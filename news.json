@@ -83,15 +83,6 @@
   },
   {
    "date": "2026-12-23",
-   "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
-   "source": "AWS What's New",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-23",
    "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
    "source": "AWS What's New",
@@ -186,6 +177,15 @@
    "title": "LangGraph 1.3.6",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
    "source": "LangGraph",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind",
    "topic": [
     "Agents"
    ]
@@ -342,15 +342,6 @@
   },
   {
    "date": "2026-12-18",
-   "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
-   "source": "AWS What's New",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-18",
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
    "url": "https://openai.com/index/human-oversight-of-ai-research",
    "source": "OpenAI",
@@ -363,42 +354,6 @@
    "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
    "source": "AWS Security blog",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
-   "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
-   "source": "AWS Security blog",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Amazon CloudWatch now supports AWS Config configuration items",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
-   "source": "AWS What's New",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
-   "source": "AWS What's New",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
-   "source": "AWS What's New",
    "topic": [
     "Agents"
    ]
@@ -435,6 +390,33 @@
    "title": "Cedar v4.16.0",
    "url": "https://github.com/cedar-policy/cedar/releases/tag/v4.16.0",
    "source": "Cedar",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+   "source": "AWS What's New",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/",
+   "source": "AWS What's New",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+   "source": "AWS What's New",
    "topic": [
     "Agents"
    ]
