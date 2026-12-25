@@ -1,0 +1,52 @@
+{
+ "checked": "December 25, 2026",
+ "note": "5 updates loaded to start.",
+ "updates": [
+  {
+   "date": "2026-12-01",
+   "area": "AWS",
+   "title": "AgentCore shows estimated cost per agent and session",
+   "summary": "Cost views are in preview. Built-in evaluators also became ten times cheaper, and custom evaluators three times cheaper.",
+   "action": "Use this in week 15, day 4, to find and shrink your most expensive session.",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+   "source": "AWS announcement"
+  },
+  {
+   "date": "2026-12-01",
+   "area": "AWS",
+   "title": "Strands Box runs on AgentCore Runtime",
+   "summary": "This open-source sandbox checks file access, commands, web requests and MCP calls against a policy you write.",
+   "action": "It is the sandbox for week 15, day 5.",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+   "source": "AWS announcement"
+  },
+  {
+   "date": "2026-12-01",
+   "area": "AWS",
+   "title": "Claude Managed Agents arrive on Bedrock in preview",
+   "summary": "AWS runs the agent harness, while tools and code run in your own account.",
+   "action": "Include it in your build-or-buy brief in week 9.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "source": "AWS blog"
+  },
+  {
+   "date": "2026-07-28",
+   "area": "Protocols",
+   "title": "MCP became stateless",
+   "summary": "The handshake and protocol session ID are gone. Servers now scale behind an ordinary load balancer.",
+   "action": "Week 7 teaches this version. Be wary of older tutorials that rely on Mcp-Session-Id.",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+   "source": "MCP specification"
+  },
+  {
+   "date": "2025-11-28",
+   "area": "Patents",
+   "title": "Only people can be inventors, even with AI help",
+   "summary": "The USPTO applies its usual inventorship test to AI-assisted work and treats AI as a tool.",
+   "action": "Record your own decisions in the invention log from week 1.",
+   "url": "https://www.federalregister.gov/documents/2025/11/28/2025-21457/revised-inventorship-guidance-for-ai-assisted-inventions",
+   "source": "Federal Register"
+  }
+ ],
+ "patches": {}
+}

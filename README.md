@@ -1,0 +1,17 @@
+# Agentic engineering leader plan
+
+A 30-week daily planner for engineering directors who want to lead agentic AI work and still build it. Each day covers one enterprise problem four ways: the problem, the theory, a hands-on AWS lab and a leadership point.
+
+Nine projects across insurance underwriting and claims run over 26 weeks. The last four weeks cover software patents.
+
+## Files
+
+- `index.html`: the page
+- `plan.js`: weeks, labs and links
+- `lectures.js`: theory notes, exam questions and weekly leadership themes
+- `daily.js`: projects, daily problems and leadership points
+- `updates.json`: field updates and corrections to single days
+
+There is no build step. To run it locally, use `python3 -m http.server` and open `http://localhost:8000`.
+
+Progress and notes stay in your browser. They are not sent anywhere. The patent material is education, not legal advice.
