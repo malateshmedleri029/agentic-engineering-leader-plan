@@ -23,6 +23,7 @@ Nine projects across insurance underwriting and claims run over 26 weeks. The la
 - `labs2.js`: guided labs with code and commands for weeks 5 and 6
 - `labs3.js`: guided labs with code and commands for weeks 7 to 9
 - `labs4.js`: guided labs with code and commands for weeks 10 to 12
+- `why.js`: why each tool and pattern was chosen, and when to switch
 - `security.js`: the security track, with guided labs
 - `covers.js`: the picture and colour of each lesson
 - `icons.js`: interface icons (Lucide, ISC license)
