@@ -2549,5 +2549,35 @@ const EXPLAIN={
 "This is a page for you to fill in, and not a program. It records what you test, the limits, and who answers a customer.",
 "A customer, or a regulator, can ask how you know that you are fair. This page is your answer.",
 ""
+],
+"w32d2.0": [
+"This is a page for you to fill in, and not a program. It divides one promise into a budget for each step.",
+"Without a budget, every team thinks that another step is the slow one.",
+""
+],
+"w32d2.1": [
+"World plays the slow services. handle answers one request in the way that a Design describes. hedged asks a second time when an answer is late. remembered reuses guidelines for a minute.",
+"You can compare five ideas in a minute, for free, before you change the real system.",
+"No output yet. You run it next."
+],
+"w32d2.2": [
+"It runs 60 requests through each design, and prints the middle and the slowest 5%.",
+"You see which idea earns its place, and which one only sounds clever.",
+""
+],
+"w32d2.4": [
+"The tests check that side by side is faster, that early words help, that only guidelines are reused, and that a late answer gets a second try.",
+"Speed is lost in small steps. These tests notice when someone puts the lookups back in a row.",
+""
+],
+"w32d2.5": [
+"It asks the same question in four ways, and measures the time until the first and the last word.",
+"Real models behave differently from day to day. Your own numbers are the only ones that count.",
+""
+],
+"w32d2.6": [
+"It adds one step to your pipeline. The step stops a release when the slowest 5% take longer than you promised.",
+"A slow version is then found before your customers find it.",
+""
 ]
 };
