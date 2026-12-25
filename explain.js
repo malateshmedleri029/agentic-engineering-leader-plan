@@ -2519,5 +2519,35 @@ const EXPLAIN={
 "git add collects your changes, and git commit saves them with a message.",
 "You can always return to this point, and the message tells others what happened.",
 ""
+],
+"w32d1.1": [
+"make_claims invents 2,000 claims from two towns with the same real risk. swap_test changes one thing that must not matter, and counts changed decisions. by_group compares how many honest customers are paid fast in each town.",
+"A rule can be unfair without naming a group. You only see it when you test for it.",
+"No output yet. You run it next."
+],
+"w32d1.2": [
+"It runs both tests on the old rule and on the new one.",
+"You see how strongly one careless line in a rule can hit a whole town.",
+""
+],
+"w32d1.4": [
+"Four tests check that the old rule is caught, that the town and the words never matter, that both towns get similar speed, and that risky claims are still reviewed.",
+"Someone will change this rule next year. The tests keep it fair when you aren't there.",
+""
+],
+"w32d1.5": [
+"It asks a model to rate the same facts twice, once in formal words and once in plain ones. Then it shows the average change.",
+"A model can judge people by their language, and nobody would see that in a rule.",
+""
+],
+"w32d1.6": [
+"It adds one step to your pipeline. The step stops the release if the new rule treats similar people differently.",
+"Fair treatment is then checked on every change, and not once a year.",
+""
+],
+"w32d1.7": [
+"This is a page for you to fill in, and not a program. It records what you test, the limits, and who answers a customer.",
+"A customer, or a regulator, can ask how you know that you are fair. This page is your answer.",
+""
 ]
 };

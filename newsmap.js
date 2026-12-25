@@ -32,12 +32,13 @@ const USED=[
 ["Terraform","terraform",["w04d4"],"Read the plan twice after an update."],
 ["FastAPI and Pydantic","fastapi|pydantic",["w01d5","w01d2"],"Update in a branch, and run your tests before you keep it."],
 ["Load testing","\\bk6\\b",["w16d4"],"Run your storm again after an update."],
+["Fair treatment","unfair discrimination|\\bbias\\b|fairness|disparate|sb ?21-169|naic.*\\bai\\b",["w32d1"],"Run your two fairness tests again with this case in mind."],
 ["Patents","patent|inventor",["w27d6","w28d2"],"Record your own decisions in the invention log."]
 ];
 // What kind of news it is. The first match counts. News that fits none of the four is left out.
 const KINDS={
 "Attacks":"\\bcve-|vulnerab|exploit|\\battack|inject|jailbreak|poison|malicious|malware|bypass|\\bescap|\\bleak|exfiltrat|loophole|hijack|backdoor|\\bflaw|\\bbreach|steal|stolen|adversarial|stale authority|\\bskips? .*check|compromis|\\brce\\b|ssrf|squatting",
-"Security":"secur|guardrail|polic(y|ies)|identit|oauth|authori[sz]|permission|sandbox|privacy|oversight|red.?team|kill switch|deletion|sign-in|least.privilege|time-bound|\\biam\\b|cedar|residency",
+"Security":"secur|discriminat|\\bbias\\b|fairness|naic|guardrail|polic(y|ies)|identit|oauth|authori[sz]|permission|sandbox|privacy|oversight|red.?team|kill switch|deletion|sign-in|least.privilege|time-bound|\\biam\\b|cedar|residency",
 "New releases":"\\bv?\\d+\\.\\d+(\\.\\d+)?\\b|releas|now available|now supports?|now gives|introducing|announc|launch|preview|general availability|\\badds?\\b|reaches|\\bis out\\b|\\bare out\\b|arrives?|became|leaves preview",
 "Improvements":"improv|faster|cheaper|cost|reduc|efficien|benchmark|evaluat|\\beval|calibrat|better|optimi|scal(e|ing)|cach|quality|measur|tracing|traces|memory|memories|retriev|vector|multi-?agent|swarm|separate"
 };
