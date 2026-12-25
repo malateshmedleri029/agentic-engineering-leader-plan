@@ -8,7 +8,8 @@ Nine projects across insurance underwriting and claims run over 26 weeks. The la
 
 - `index.html`: the page
 - `app.js`: menu, screens and progress
-- `claude.js`: what to do by hand, in a pair or with Claude Code, for each week
+- `claude.js`: what you finish, what Claude Code can add and what to keep, for each week
+- `who.js`: the owner of every lab task: you, Claude Code or together
 - `plan.js`: weeks, labs and links
 - `lectures.js`: theory notes, exam questions and weekly leadership themes
 - `daily.js`: projects, daily problems and leadership points
