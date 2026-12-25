@@ -54,7 +54,7 @@ class Workshop:
         else:
             command[0] = sys.executable
         try:
-            done = subprocess.run(command, cwd=self.folder, capture_output=True, text=True, timeout=60)
+            done = subprocess.run(command, cwd=self.folder, capture_output=True, text=True, timeout=60, check=False)
         except subprocess.TimeoutExpired:
             return {"passed": False, "output": "The tests ran longer than 60 seconds. Is there an endless loop?"}
         return {"passed": done.returncode == 0, "output": (done.stdout + done.stderr)[-2500:]}

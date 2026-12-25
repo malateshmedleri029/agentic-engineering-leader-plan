@@ -11,7 +11,7 @@ for number in range(10):
     where = f"{rng.choice(['before', 'after'])} {rng.choice(STEPS)}"
     with tempfile.TemporaryDirectory() as folder:
         command = [sys.executable, "-m", "fde_lab.durable", folder, *([] if safe else ["unsafe"])]
-        first = subprocess.run(command, env={**os.environ, "CRASH_AT": where}, capture_output=True, text=True)
+        first = subprocess.run(command, env={**os.environ, "CRASH_AT": where}, capture_output=True, text=True, check=False)
         subprocess.run(command, check=True, capture_output=True)  # start again: it goes on from the journal
         effects = Outside(f"{folder}/world.db").all()
     extra = len(effects) - len(set(effects))

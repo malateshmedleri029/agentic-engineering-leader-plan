@@ -89,6 +89,6 @@ if __name__ == "__main__":
                 print(f"{fail or 'nothing':8} fails -> {out.splitlines()[0]:45} money {out.splitlines()[1].split('}')[0]}}}")
         with tempfile.TemporaryDirectory() as folder:
             command = [sys.executable, "-m", "fde_lab.saga", folder, "letter"]
-            crash = subprocess.run(command, env={**os.environ, "CRASH_AT": "after undo rest"}, capture_output=True, text=True)
+            crash = subprocess.run(command, env={**os.environ, "CRASH_AT": "after undo rest"}, capture_output=True, text=True, check=False)
             print("\nPower cut in the middle of the undo:", crash.stdout.strip())
             print("Start again:", subprocess.run(command, capture_output=True, text=True, check=True).stdout.splitlines()[0:2])
