@@ -70,12 +70,15 @@ def read(source: str, body: bytes, choosy: bool, now: datetime) -> list[dict[str
             continue
         if re.search(r"(?:\d|[.-])(a|b|rc|dev|alpha|beta)\.?\d+$", title):  # early test releases aren't news
             continue
-        topics = [name for name, pattern in TOPICS.items() if re.search(pattern, title, re.IGNORECASE)]
+        if re.match(r"[a-z-]+(/|==)", title) and not re.match(r"(python/|langgraph==)", title):  # side packages of a project
+            continue
+        title = re.sub(r"^(python/|langgraph==)", "", title).replace("$", "").replace("^{4}", "4")
+        topics = [name for name, pattern in TOPICS.items() if re.search(pattern, f"{title} {source}" if source.startswith("arXiv") else title, re.IGNORECASE)]
         if choosy and not topics:
             continue
         name = f"{source} {title}" if re.match(r"(?:[a-z-]+(?:/|==))?v?\d+\.\d[\w.]*", title) else title
         out.append({"date": made.date().isoformat(), "title": name[:160], "url": url, "source": source, "topic": topics or ["MCP" if "MCP" in source else "Vector" if source == "pgvector" else "Agents"]})
-    return sorted(out, key=lambda i: str(i["date"]), reverse=True)[:PER_PAPER if source.startswith("arXiv") else PER_SOURCE]
+    return sorted(out, key=lambda i: str(i["date"]), reverse=True)[:PER_PAPER if source.startswith("arXiv") or source in ("Strands Agents", "LangGraph") else PER_SOURCE]
 
 
 def main() -> None:
