@@ -127,7 +127,7 @@ const WEEKS=[
 [1,"Underwriting agents with Strands","A Strands agent runs on managed AgentCore Runtime.",[
 ["First Strands agent","Agents, tools, sessions, hooks.","Build an underwriting helper with two tools: look up a guideline and check a submission for missing facts. Compare it with your week 2 loop.","You can point to the loop, tools and state.","strands"],
 ["Set up the AgentCore CLI","How create, run, deploy and observe fit one lifecycle.","Install @aws/agentcore and create a project from the Python Strands template. Read every generated file.","You can explain what each file is for.","accli"],
-["Workflow as a graph","Fixed steps against model-driven steps.","Build submission intake as a graph: classify, extract, check appetite, refer. Only two steps may use a model.","The same submission always takes the same route.","strands"],
+["Workflow as a graph","Fixed steps against model-driven steps.","Build submission intake as a graph: classify, extract, check appetite, refer. Only one step may use a model.","The same submission always takes the same route.","strands"],
 ["State and memory","Session state, long-term memory, what must never be stored.","Remember a broker's preferences between sessions. Add a delete-my-data path.","A second session uses the memory, and deletion works.","ac"],
 ["Deploy to AgentCore Runtime","Managed runtime compared with Fargate and Lambda.","Deploy with the CLI, call it from Python, then read the trace.","You can state cost and latency for one request.","ac"],
 ["Ship: submission triage agent v0","Writing a decision record.","Release the agent and write an ADR: why AgentCore Runtime and not Fargate.","The ADR names what would change your mind.","acdev"],
@@ -135,12 +135,12 @@ const WEEKS=[
 // Week 6
 [1,"Retrieval over guidelines, submissions and policies","Answers cite the right clause, and you can prove it.",[
 ["Parsing and chunking","Layout-aware parsing, tables, chunk size and overlap.","Create 15 synthetic PDFs: underwriting guidelines, loss histories and policies, with tables. Parse them two ways and compare the losses.","You list three failure types with examples.","rag"],
-["Embeddings and pgvector","Similarity, indexes, metadata filters.","Store chunks in Postgres with pgvector, filtered by line of business and tenant.","A query for tenant A never returns tenant B's data.","pgv"],
+["Embeddings and pgvector","Similarity, indexes, metadata filters.","Store chunks in Postgres with pgvector, filtered by tenant.","A query for tenant A never returns tenant B's data.","pgv"],
 ["Hybrid search and reranking","Keyword plus vector, fusion, rerankers.","Add full-text search and reciprocal rank fusion. Test on 30 questions.","Recall at 5 is reported for all three setups.","pgv"],
 ["Grounded answers","Citations, abstaining, conflicting sources.","Answer with clause citations, and refuse when evidence is missing.","Ten unanswerable questions get at least nine refusals.","rag"],
 ["Agentic retrieval","When the agent should plan its own searches.","Give the agent search and open_document tools. Compare with your fixed pipeline.","You know which question types justify the cost.","context"],
 ["Ship: underwriting assistant","Explaining retrieval quality to a business owner.","Release project 2: submission in, sourced referral note out. Add a one-page retrieval scorecard.","A non-engineer understands the scorecard.","rag"],
-["Paper: Lost in the middle","Position effects in long context.","Move the key clause to the start, middle and end. Re-run ten questions.","You have a small chart of your own.","lost"]]],
+["Paper: Lost in the middle","Position effects in long context.","Hide one fact at the start, middle and end of a long text. Count how often the model finds it.","You have a small table of your own.","lost"]]],
 // Week 7
 [1,"MCP: connect agents to real systems","You run a secure MCP server on the current spec.",[
 ["Protocol mental model","Tools, resources, prompts, transports; what the July 2026 release made stateless.","Read the key changes and draw one request end to end.","You can explain why session IDs were removed.","mcpspec"],

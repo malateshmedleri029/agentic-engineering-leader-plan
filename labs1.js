@@ -2,11 +2,12 @@
 // Code that starts with "# file: path" is a file to create. Other code is typed in a terminal, from the fde-lab folder.
 const R=(s,...v)=>String.raw(s,...v).replaceAll("@@{","$"+"{"); // write @@{ for a literal ${
 const LABS={
-w01d1:{min:50,have:"A Mac, Linux or Windows (WSL) computer, Git, and a code editor. No AWS account yet.",t:[
-["Install uv and create the project","uv manages Python and packages for you. If uv is missing, install it from docs.astral.sh/uv first.",R`uv init --package fde-lab
+w01d1:{min:50,have:"The ten steps on the Start here page, done once. No AWS account yet.",t:[
+["Install uv and create the project","Run these in your learn folder from the Start here page. The last line opens the new project in VS Code. Use that window for every lab in weeks 1 to 6.",R`uv init --package fde-lab
 cd fde-lab
 uv add --dev ruff mypy pytest
-mkdir -p tests data papers`,"A folder with pyproject.toml, uv.lock and src/fde_lab."],
+mkdir -p tests data papers
+code .`,"A folder with pyproject.toml, uv.lock and src/fde_lab."],
 ["Write three cleaning functions","Create this file. Read each line, then close it and try to write one function from memory.",R`# file: src/fde_lab/clean.py
 from datetime import date, datetime
 

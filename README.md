@@ -14,7 +14,9 @@ Nine projects across insurance underwriting and claims run over 26 weeks. The la
 - `lectures.js`: theory notes, exam questions and weekly leadership themes
 - `daily.js`: projects, daily problems and leadership points
 - `labs1.js`: guided labs with code and commands for weeks 1 to 4
-- `guides.js`: step-by-step guides for weeks 5 to 30
+- `labs2.js`: guided labs with code and commands for weeks 5 and 6
+- `guides.js`: step-by-step guides for weeks 7 to 30
+- `extras.js`: computer set-up, common fixes, weekly pictures and key words
 - `updates.json`: field updates and corrections to single days
 
 There is no build step. To run it locally, use `python3 -m http.server` and open `http://localhost:8000`.
