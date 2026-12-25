@@ -15,73 +15,27 @@
    "date": "2026-12-24",
    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
    "url": "https://arxiv.org/abs/2612.41397v1",
-   "source": "arXiv: agents and retrieval",
+   "source": "arXiv paper: agents",
    "topic": [
     "Agents",
     "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-   "url": "https://arxiv.org/abs/2612.41368v1",
-   "source": "arXiv: agents and retrieval",
-   "topic": [
-    "Agents"
    ]
   },
   {
    "date": "2026-12-24",
    "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
    "url": "https://arxiv.org/abs/2612.41276v1",
-   "source": "arXiv: agents and retrieval",
+   "source": "arXiv paper: agents",
    "topic": [
     "Agents",
     "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Evolving Agent Expertise from Conversational Feedback",
-   "url": "https://arxiv.org/abs/2612.41207v1",
-   "source": "arXiv: agents and retrieval",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "REFINE: RAG-based LLM Framework for Network Configuration",
-   "url": "https://arxiv.org/abs/2612.41101v1",
-   "source": "arXiv: agents and retrieval",
-   "topic": [
-    "RAG",
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
-   "url": "https://arxiv.org/abs/2612.41074v1",
-   "source": "arXiv: agents and retrieval",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Manicraft: Agentic Manipulation of Articulated Objects",
-   "url": "https://arxiv.org/abs/2612.41040v1",
-   "source": "arXiv: agents and retrieval",
-   "topic": [
-    "Agents"
    ]
   },
   {
    "date": "2026-12-24",
    "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
    "url": "https://arxiv.org/abs/2612.40763v1",
-   "source": "arXiv: agents and retrieval",
+   "source": "arXiv paper: agents",
    "topic": [
     "Agents",
     "Gen AI"
@@ -89,22 +43,45 @@
   },
   {
    "date": "2026-12-24",
-   "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
-   "url": "https://arxiv.org/abs/2612.40708v1",
-   "source": "arXiv: agents and retrieval",
+   "title": "Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation",
+   "url": "https://arxiv.org/abs/2612.40242v1",
+   "source": "arXiv paper: RAG",
    "topic": [
-    "Agents",
-    "Gen AI"
+    "RAG",
+    "Vector",
+    "Memory"
    ]
   },
   {
    "date": "2026-12-24",
-   "title": "Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory",
-   "url": "https://arxiv.org/abs/2612.40671v1",
-   "source": "arXiv: agents and retrieval",
+   "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+   "url": "https://arxiv.org/abs/2612.41075v1",
+   "source": "arXiv paper: memory",
    "topic": [
     "Memory",
     "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+   "url": "https://arxiv.org/abs/2612.40465v1",
+   "source": "arXiv paper: memory",
+   "topic": [
+    "Memory",
+    "Agents",
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+   "url": "https://arxiv.org/abs/2612.40396v1",
+   "source": "arXiv paper: guardrails",
+   "topic": [
+    "Guardrails",
+    "Agents",
+    "Gen AI"
    ]
   },
   {
@@ -137,7 +114,7 @@
   },
   {
    "date": "2026-12-23",
-   "title": "typescript/v1.30.0",
+   "title": "Strands Agents typescript/v1.30.0",
    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/typescript%2Fv1.30.0",
    "source": "Strands Agents",
    "topic": [
@@ -146,7 +123,7 @@
   },
   {
    "date": "2026-12-23",
-   "title": "python/v1.71.0",
+   "title": "Strands Agents python/v1.71.0",
    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.71.0",
    "source": "Strands Agents",
    "topic": [
@@ -155,11 +132,48 @@
   },
   {
    "date": "2026-12-23",
-   "title": "harness-cli/v0.7.2",
+   "title": "Strands Agents harness-cli/v0.7.2",
    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.7.2",
    "source": "Strands Agents",
    "topic": [
     "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+   "url": "https://arxiv.org/abs/2612.39682v1",
+   "source": "arXiv paper: RAG",
+   "topic": [
+    "RAG"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
+   "url": "https://arxiv.org/abs/2612.39410v1",
+   "source": "arXiv paper: RAG",
+   "topic": [
+    "RAG"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "title": "When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments",
+   "url": "https://arxiv.org/abs/2612.38409v1",
+   "source": "arXiv paper: memory",
+   "topic": [
+    "Memory",
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
+   "url": "https://arxiv.org/abs/2612.38522v1",
+   "source": "arXiv paper: MCP",
+   "topic": [
+    "MCP"
    ]
   },
   {
@@ -227,7 +241,7 @@
   },
   {
    "date": "2026-12-22",
-   "title": "langgraph==1.3.6",
+   "title": "LangGraph langgraph==1.3.6",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
    "source": "LangGraph",
    "topic": [
@@ -236,7 +250,7 @@
   },
   {
    "date": "2026-12-22",
-   "title": "langgraph-checkpoint==4.4.2",
+   "title": "LangGraph langgraph-checkpoint==4.4.2",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2",
    "source": "LangGraph",
    "topic": [
@@ -267,6 +281,45 @@
    "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
    "source": "Simon Willison",
    "topic": [
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors",
+   "url": "https://arxiv.org/abs/2612.37646v1",
+   "source": "arXiv paper: vector search",
+   "topic": [
+    "Vector"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "HIG: A Balanced Hierarchical IVF Index for Efficient Range-Filtered Vector Search",
+   "url": "https://arxiv.org/abs/2612.37231v1",
+   "source": "arXiv paper: vector search",
+   "topic": [
+    "Vector"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+   "url": "https://arxiv.org/abs/2612.36512v1",
+   "source": "arXiv paper: guardrails",
+   "topic": [
+    "Guardrails",
+    "Agents",
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+   "url": "https://arxiv.org/abs/2612.36131v1",
+   "source": "arXiv paper: guardrails",
+   "topic": [
+    "Guardrails",
     "Gen AI"
    ]
   },
@@ -319,7 +372,7 @@
   },
   {
    "date": "2026-12-21",
-   "title": "v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging",
+   "title": "MCP Python SDK v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging",
    "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
    "source": "MCP Python SDK",
    "topic": [
@@ -372,8 +425,17 @@
    ]
   },
   {
+   "date": "2026-12-20",
+   "title": "Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study",
+   "url": "https://arxiv.org/abs/2612.33110v1",
+   "source": "arXiv paper: MCP",
+   "topic": [
+    "MCP"
+   ]
+  },
+  {
    "date": "2026-12-19",
-   "title": "v2.4.0 - New OAuth client, Skills, extensions API, and middleware",
+   "title": "MCP Python SDK v2.4.0 - New OAuth client, Skills, extensions API, and middleware",
    "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
    "source": "MCP Python SDK",
    "topic": [
@@ -392,7 +454,7 @@
   },
   {
    "date": "2026-12-18",
-   "title": "langgraph==1.3.5",
+   "title": "LangGraph langgraph==1.3.5",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5",
    "source": "LangGraph",
    "topic": [
@@ -401,7 +463,7 @@
   },
   {
    "date": "2026-12-18",
-   "title": "langgraph-prebuilt==1.2.0",
+   "title": "LangGraph langgraph-prebuilt==1.2.0",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
    "source": "LangGraph",
    "topic": [
@@ -455,6 +517,15 @@
    ]
   },
   {
+   "date": "2026-12-18",
+   "title": "Query exposure and ranking fidelity in policy-controlled vector search",
+   "url": "https://arxiv.org/abs/2612.31581v1",
+   "source": "arXiv paper: vector search",
+   "topic": [
+    "Vector"
+   ]
+  },
+  {
    "date": "2026-12-17",
    "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
@@ -492,7 +563,7 @@
   },
   {
    "date": "2026-12-16",
-   "title": "harness-cli/v0.7.1",
+   "title": "Strands Agents harness-cli/v0.7.1",
    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.7.1",
    "source": "Strands Agents",
    "topic": [
@@ -501,7 +572,7 @@
   },
   {
    "date": "2026-12-16",
-   "title": "langgraph==1.3.4",
+   "title": "LangGraph langgraph==1.3.4",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
    "source": "LangGraph",
    "topic": [
@@ -510,7 +581,7 @@
   },
   {
    "date": "2026-12-16",
-   "title": "langgraph-checkpoint==4.4.1",
+   "title": "LangGraph langgraph-checkpoint==4.4.1",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
    "source": "LangGraph",
    "topic": [
@@ -537,7 +608,7 @@
   },
   {
    "date": "2026-12-15",
-   "title": "typescript/v1.29.0",
+   "title": "Strands Agents typescript/v1.29.0",
    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/typescript%2Fv1.29.0",
    "source": "Strands Agents",
    "topic": [
@@ -546,7 +617,7 @@
   },
   {
    "date": "2026-12-15",
-   "title": "python/v1.70.0",
+   "title": "Strands Agents python/v1.70.0",
    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.70.0",
    "source": "Strands Agents",
    "topic": [
@@ -555,7 +626,7 @@
   },
   {
    "date": "2026-12-15",
-   "title": "harness-typescript/v0.8.0",
+   "title": "Strands Agents harness-typescript/v0.8.0",
    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/harness-typescript%2Fv0.8.0",
    "source": "Strands Agents",
    "topic": [
@@ -564,7 +635,7 @@
   },
   {
    "date": "2026-12-15",
-   "title": "harness-python/v0.8.0",
+   "title": "Strands Agents harness-python/v0.8.0",
    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/harness-python%2Fv0.8.0",
    "source": "Strands Agents",
    "topic": [
@@ -573,7 +644,7 @@
   },
   {
    "date": "2026-12-15",
-   "title": "langgraph-cli==0.5.2",
+   "title": "LangGraph langgraph-cli==0.5.2",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2",
    "source": "LangGraph",
    "topic": [
@@ -608,8 +679,17 @@
    ]
   },
   {
+   "date": "2026-12-15",
+   "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+   "url": "https://arxiv.org/abs/2612.25397v1",
+   "source": "arXiv paper: MCP",
+   "topic": [
+    "MCP"
+   ]
+  },
+  {
    "date": "2026-12-14",
-   "title": "langgraph-checkpoint-conformance==0.0.3",
+   "title": "LangGraph langgraph-checkpoint-conformance==0.0.3",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
    "source": "LangGraph",
    "topic": [
@@ -618,7 +698,7 @@
   },
   {
    "date": "2026-12-14",
-   "title": "langgraph-checkpoint==4.4.0",
+   "title": "LangGraph langgraph-checkpoint==4.4.0",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
    "source": "LangGraph",
    "topic": [
@@ -636,7 +716,7 @@
   },
   {
    "date": "2026-12-12",
-   "title": "langgraph==1.3.3",
+   "title": "LangGraph langgraph==1.3.3",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
    "source": "LangGraph",
    "topic": [
@@ -687,6 +767,69 @@
    "source": "Google DeepMind",
    "topic": [
     "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face",
+   "topic": [
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Strands Agents typescript/v1.28.0",
+   "url": "https://github.com/strands-agents/harness-sdk/releases/tag/typescript%2Fv1.28.0",
+   "source": "Strands Agents",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Strands Agents harness-typescript/v0.7.0",
+   "url": "https://github.com/strands-agents/harness-sdk/releases/tag/harness-typescript%2Fv0.7.0",
+   "source": "Strands Agents",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "Hugging Face",
+   "topic": [
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "title": "Evaluating agents entirely on the Hub",
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "source": "Hugging Face",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "source": "Hugging Face",
+   "topic": [
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "url": "https://huggingface.co/blog/training-swarms",
+   "source": "Hugging Face",
+   "topic": [
+    "Agents"
    ]
   }
  ]
