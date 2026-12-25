@@ -31,6 +31,9 @@ The 3-month path has 91 lessons. The full course has 217, with nine projects acr
 - `covers.js`: the picture and colour of each lesson
 - `icons.js`: interface icons (Lucide, ISC license)
 - `guides.js`: step-by-step guides for weeks 13 to 30
+- `shared.js`: who is responsible for what: the person, the AI agent, code or AWS
+- `newsmap.js`: which news belongs to the course, and to which lesson
+- `stamp.py`: run it before each push, so that browsers load the new files
 - `overview.js`: for each project, the problem across companies, our goal and how we solve it, with sources
 - `extras.js`: computer set-up, common fixes, weekly pictures and key words
 - `updates.json`: field updates and corrections to single days
