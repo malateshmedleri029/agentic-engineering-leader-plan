@@ -20,8 +20,9 @@ FEEDS = [
     ("Google DeepMind", "https://deepmind.google/blog/rss.xml", True),
     ("Hugging Face", "https://huggingface.co/blog/feed.xml", True),
     ("Simon Willison", "https://simonwillison.net/atom/everything/", True),
-    ("arXiv: agents and retrieval", "https://export.arxiv.org/api/query?search_query=all:%22LLM+agents%22+OR+all:%22retrieval-augmented%22+OR+all:%22prompt+injection%22"
-     "&sortBy=submittedDate&sortOrder=descending&max_results=25", True),
+    *((f"arXiv paper: {name}", "https://export.arxiv.org/api/query?search_query=ti:" + words + "&sortBy=submittedDate&sortOrder=descending&max_results=12", True)
+      for name, words in {"agents": "%22LLM+agents%22", "RAG": "%22retrieval-augmented%22", "memory": "%22agent+memory%22", "vector search": "%22vector+search%22",
+                          "guardrails": "%22prompt+injection%22", "MCP": "%22model+context+protocol%22"}.items()),
 ]
 TOPICS = {
     "MCP": r"\bmcp\b|model context protocol", "RAG": r"\brag\b|retriev|knowledge base", "Vector": r"vector|embedding|rerank",
@@ -29,7 +30,7 @@ TOPICS = {
     "Agents": r"\bagents?\b|agentic|agentcore|bedrock|langgraph|strands",
     "Gen AI": r"\bllms?\b|gpt|claude|gemini|\bnova\b|llama|qwen|mistral|generative|foundation model|language model",
 }
-DAYS, MOST, PER_SOURCE = 21, 80, 10
+DAYS, MOST, PER_SOURCE, PER_PAPER = 30, 90, 10, 3
 
 
 def text(node: ET.Element, *names: str) -> str:
@@ -72,9 +73,9 @@ def read(source: str, body: bytes, choosy: bool, now: datetime) -> list[dict[str
         topics = [name for name, pattern in TOPICS.items() if re.search(pattern, title, re.IGNORECASE)]
         if choosy and not topics:
             continue
-        name = f"{source} {title}" if re.fullmatch(r"v?\d[\w.]*", title) else title
+        name = f"{source} {title}" if re.match(r"(?:[a-z-]+(?:/|==))?v?\d+\.\d[\w.]*", title) else title
         out.append({"date": made.date().isoformat(), "title": name[:160], "url": url, "source": source, "topic": topics or ["MCP" if "MCP" in source else "Vector" if source == "pgvector" else "Agents"]})
-    return sorted(out, key=lambda i: str(i["date"]), reverse=True)[:PER_SOURCE]
+    return sorted(out, key=lambda i: str(i["date"]), reverse=True)[:PER_PAPER if source.startswith("arXiv") else PER_SOURCE]
 
 
 def main() -> None:
