@@ -6,6 +6,7 @@
    "title": "FastAPI 0.168.5",
    "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.5",
    "source": "FastAPI",
+   "kind": "New releases",
    "topic": [
     "Agents"
    ]
@@ -15,6 +16,7 @@
    "title": "Claude Code v2.1.358",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
    "source": "Claude Code",
+   "kind": "New releases",
    "topic": [
     "Gen AI"
    ]
@@ -24,6 +26,7 @@
    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
    "source": "AWS Machine Learning blog",
+   "kind": "Security",
    "topic": [
     "Guardrails",
     "Agents"
@@ -34,6 +37,7 @@
    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
    "url": "https://arxiv.org/abs/2612.41397v1",
    "source": "arXiv paper: agents",
+   "kind": "Attacks",
    "topic": [
     "Agents",
     "Gen AI"
@@ -44,6 +48,7 @@
    "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
    "url": "https://arxiv.org/abs/2612.41276v1",
    "source": "arXiv paper: agents",
+   "kind": "Security",
    "topic": [
     "Agents",
     "Gen AI"
@@ -54,6 +59,7 @@
    "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
    "url": "https://arxiv.org/abs/2612.41075v1",
    "source": "arXiv paper: memory",
+   "kind": "Security",
    "topic": [
     "Memory",
     "Agents"
@@ -64,6 +70,7 @@
    "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
    "url": "https://arxiv.org/abs/2612.40465v1",
    "source": "arXiv paper: memory",
+   "kind": "Security",
    "topic": [
     "Memory",
     "Agents",
@@ -75,6 +82,7 @@
    "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
    "url": "https://arxiv.org/abs/2612.40396v1",
    "source": "arXiv paper: prompt injection",
+   "kind": "Attacks",
    "topic": [
     "Guardrails",
     "Agents",
@@ -83,9 +91,20 @@
   },
   {
    "date": "2026-12-23",
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "source": "Microsoft Security blog",
+   "kind": "Attacks",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-23",
    "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
    "source": "AWS What's New",
+   "kind": "New releases",
    "topic": [
     "Agents",
     "Gen AI"
@@ -96,6 +115,7 @@
    "title": "Strands Agents v1.71.0",
    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.71.0",
    "source": "Strands Agents",
+   "kind": "New releases",
    "topic": [
     "Agents"
    ]
@@ -105,6 +125,7 @@
    "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
    "url": "https://arxiv.org/abs/2612.39682v1",
    "source": "arXiv paper: RAG",
+   "kind": "Improvements",
    "topic": [
     "RAG"
    ]
@@ -114,26 +135,9 @@
    "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
    "url": "https://arxiv.org/abs/2612.39410v1",
    "source": "arXiv paper: RAG",
+   "kind": "Improvements",
    "topic": [
     "RAG"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
-   "url": "https://arxiv.org/abs/2612.38522v1",
-   "source": "arXiv paper: MCP",
-   "topic": [
-    "MCP"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-   "source": "AWS Machine Learning blog",
-   "topic": [
-    "Agents"
    ]
   },
   {
@@ -141,6 +145,7 @@
    "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
    "source": "AWS Machine Learning blog",
+   "kind": "Improvements",
    "topic": [
     "Agents"
    ]
@@ -150,17 +155,9 @@
    "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
    "source": "AWS Machine Learning blog",
+   "kind": "Security",
    "topic": [
     "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
-   "source": "AWS Machine Learning blog",
-   "topic": [
-    "Gen AI"
    ]
   },
   {
@@ -168,6 +165,7 @@
    "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
    "source": "AWS Machine Learning blog",
+   "kind": "New releases",
    "topic": [
     "Agents"
    ]
@@ -177,24 +175,7 @@
    "title": "LangGraph 1.3.6",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
    "source": "LangGraph",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Bringing real-time security oversight to AI agents",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "source": "Google DeepMind",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-   "source": "Simon Willison",
+   "kind": "New releases",
    "topic": [
     "Agents"
    ]
@@ -204,6 +185,7 @@
    "title": "Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors",
    "url": "https://arxiv.org/abs/2612.37646v1",
    "source": "arXiv paper: vector search",
+   "kind": "Improvements",
    "topic": [
     "Vector"
    ]
@@ -213,6 +195,7 @@
    "title": "HIG: A Balanced Hierarchical IVF Index for Efficient Range-Filtered Vector Search",
    "url": "https://arxiv.org/abs/2612.37231v1",
    "source": "arXiv paper: vector search",
+   "kind": "Improvements",
    "topic": [
     "Vector"
    ]
@@ -222,6 +205,7 @@
    "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
    "url": "https://arxiv.org/abs/2612.36512v1",
    "source": "arXiv paper: prompt injection",
+   "kind": "Attacks",
    "topic": [
     "Guardrails",
     "Agents",
@@ -229,13 +213,49 @@
    ]
   },
   {
-   "date": "2026-12-21",
-   "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
-   "source": "AWS What's New",
+   "date": "2026-12-22",
+   "title": "pypdf:  pypdf allows excessive memory use through crafted CMap entries",
+   "url": "https://github.com/advisories/GHSA-vxwm-8m4v-3m2w",
+   "source": "GitHub security advisories",
+   "summary": "Severity: high. Repaired in version 7.2.0.",
+   "action": "If your project has an older version, run uv add 'pypdf>=7.2.0', and then run your tests.",
+   "kind": "Attacks",
    "topic": [
-    "Agents",
-    "Gen AI"
+    "Guardrails"
+   ],
+   "lesson": "w06d1"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "pillow: Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+   "url": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9",
+   "source": "GitHub security advisories",
+   "summary": "Severity: medium. There is no repaired version yet.",
+   "action": "Check if your lab uses the affected part, and watch for a repair.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w06d1"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/",
+   "source": "AWS Security Bulletins",
+   "kind": "Attacks",
+   "topic": [
+    "MCP"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+   "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+   "source": "Unit 42",
+   "kind": "Attacks",
+   "topic": [
+    "Agents"
    ]
   },
   {
@@ -243,6 +263,7 @@
    "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
    "source": "AWS What's New",
+   "kind": "New releases",
    "topic": [
     "Agents",
     "Gen AI"
@@ -253,6 +274,7 @@
    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
    "source": "AWS What's New",
+   "kind": "New releases",
    "topic": [
     "Gen AI"
    ]
@@ -262,6 +284,7 @@
    "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
    "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
    "source": "AWS Machine Learning blog",
+   "kind": "Improvements",
    "topic": [
     "Agents",
     "Gen AI"
@@ -272,17 +295,9 @@
    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
    "source": "AWS Machine Learning blog",
+   "kind": "New releases",
    "topic": [
     "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-   "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-   "source": "AWS Machine Learning blog",
-   "topic": [
-    "Agents"
    ]
   },
   {
@@ -290,17 +305,9 @@
    "title": "MCP Python SDK v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging",
    "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
    "source": "MCP Python SDK",
+   "kind": "New releases",
    "topic": [
     "MCP"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "source": "OpenAI",
-   "topic": [
-    "Gen AI"
    ]
   },
   {
@@ -308,6 +315,7 @@
    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
    "source": "Simon Willison",
+   "kind": "New releases",
    "topic": [
     "Gen AI"
    ]
@@ -317,8 +325,19 @@
    "title": "Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study",
    "url": "https://arxiv.org/abs/2612.33110v1",
    "source": "arXiv paper: MCP",
+   "kind": "Security",
    "topic": [
     "MCP"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/",
+   "source": "AWS Security Bulletins",
+   "kind": "Attacks",
+   "topic": [
+    "Agents"
    ]
   },
   {
@@ -326,18 +345,9 @@
    "title": "AWS Lambda durable functions now supports stopping executions in bulk",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
    "source": "AWS What's New",
+   "kind": "New releases",
    "topic": [
     "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
-   "source": "AWS What's New",
-   "topic": [
-    "Agents",
-    "Gen AI"
    ]
   },
   {
@@ -345,6 +355,27 @@
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
    "url": "https://openai.com/index/human-oversight-of-ai-research",
    "source": "OpenAI",
+   "kind": "Security",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/",
+   "source": "AWS Security Bulletins",
+   "kind": "Attacks",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/",
+   "source": "AWS Security Bulletins",
+   "kind": "Attacks",
    "topic": [
     "Agents"
    ]
@@ -354,6 +385,7 @@
    "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
    "source": "AWS Security blog",
+   "kind": "Security",
    "topic": [
     "Agents"
    ]
@@ -363,17 +395,9 @@
    "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
    "source": "AWS What's New",
+   "kind": "New releases",
    "topic": [
     "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "title": "The Official Swift SDK for MCP Reaches Tier 1",
-   "url": "https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/",
-   "source": "MCP blog",
-   "topic": [
-    "MCP"
    ]
   },
   {
@@ -381,6 +405,7 @@
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
    "source": "Hugging Face",
+   "kind": "Improvements",
    "topic": [
     "Agents"
    ]
@@ -390,15 +415,7 @@
    "title": "Cedar v4.16.0",
    "url": "https://github.com/cedar-policy/cedar/releases/tag/v4.16.0",
    "source": "Cedar",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
-   "source": "AWS What's New",
+   "kind": "New releases",
    "topic": [
     "Agents"
    ]
@@ -408,15 +425,27 @@
    "title": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/",
    "source": "AWS What's New",
+   "kind": "New releases",
    "topic": [
     "Agents"
    ]
   },
   {
-   "date": "2026-12-16",
-   "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
-   "source": "AWS What's New",
+   "date": "2026-12-15",
+   "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+   "url": "https://arxiv.org/abs/2612.25397v1",
+   "source": "arXiv paper: MCP",
+   "kind": "Attacks",
+   "topic": [
+    "MCP"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+   "source": "Microsoft Security blog",
+   "kind": "Attacks",
    "topic": [
     "Agents"
    ]
@@ -426,6 +455,7 @@
    "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
    "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
    "source": "AWS Security blog",
+   "kind": "Security",
    "topic": [
     "MCP"
    ]
@@ -435,6 +465,7 @@
    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
    "url": "https://huggingface.co/blog/training-swarms-part-2",
    "source": "Hugging Face",
+   "kind": "Improvements",
    "topic": [
     "Agents"
    ]
@@ -444,6 +475,7 @@
    "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
    "url": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
    "source": "AWS Security blog",
+   "kind": "Security",
    "topic": [
     "MCP",
     "Agents"
@@ -454,6 +486,7 @@
    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
    "url": "https://huggingface.co/blog/recall-eval",
    "source": "Hugging Face",
+   "kind": "New releases",
    "topic": [
     "Memory",
     "Agents"
@@ -464,6 +497,7 @@
    "title": "A2A Python SDK v1.4.1",
    "url": "https://github.com/a2aproject/a2a-python/releases/tag/v1.4.1",
    "source": "A2A Python SDK",
+   "kind": "New releases",
    "topic": [
     "Agents"
    ]
@@ -473,6 +507,7 @@
    "title": "pgvector v1.0.0",
    "url": "https://github.com/pgvector/pgvector/releases/tag/v1.0.0",
    "source": "pgvector",
+   "kind": "New releases",
    "topic": [
     "Vector"
    ]
@@ -482,6 +517,7 @@
    "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
    "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
    "source": "AWS Security blog",
+   "kind": "Security",
    "topic": [
     "Agents"
    ]
@@ -491,17 +527,19 @@
    "title": "Terraform AWS provider v6.75.0",
    "url": "https://github.com/hashicorp/terraform-provider-aws/releases/tag/v6.75.0",
    "source": "Terraform AWS provider",
+   "kind": "New releases",
    "topic": [
     "Agents"
    ]
   },
   {
-   "date": "2026-11-30",
-   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-   "source": "Hugging Face",
+   "date": "2026-12-01",
+   "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+   "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
+   "source": "Unit 42",
+   "kind": "Attacks",
    "topic": [
-    "Gen AI"
+    "Agents"
    ]
   },
   {
@@ -509,6 +547,7 @@
    "title": "Evaluating agents entirely on the Hub",
    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
    "source": "Hugging Face",
+   "kind": "Improvements",
    "topic": [
     "Agents"
    ]
@@ -518,9 +557,179 @@
    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
    "url": "https://huggingface.co/blog/training-swarms",
    "source": "Hugging Face",
+   "kind": "Improvements",
    "topic": [
     "Agents"
    ]
+  },
+  {
+   "date": "2026-11-19",
+   "title": "mcp: Model Context Protocol Python SDK: OAuth client could send credentials to an authorization server chosen by the MCP server",
+   "url": "https://github.com/advisories/GHSA-qx49-fqc8-xw99",
+   "source": "GitHub security advisories",
+   "summary": "Severity: high. Repaired in version 1.30.0, 2.2.0.",
+   "action": "If your project has an older version, run uv add 'mcp>=2.2.0', and then run your tests.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w07d2"
+  },
+  {
+   "date": "2026-11-19",
+   "title": "next: Next.js: HttpOnly cookie exposure through internal response header on Next.js Edge runtime routes",
+   "url": "https://github.com/advisories/GHSA-f3mh-rxg3-f5g2",
+   "source": "GitHub security advisories",
+   "summary": "Severity: medium. Repaired in version 15.5.29, 16.4.5.",
+   "action": "If your project has an older version, run npm install next@latest, and then run your tests.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w17d4"
+  },
+  {
+   "date": "2026-11-19",
+   "title": "next: Next.js: SVG rejection bypass in the image optimization",
+   "url": "https://github.com/advisories/GHSA-7qx7-33qx-rqx2",
+   "source": "GitHub security advisories",
+   "summary": "Severity: medium. Repaired in version 15.5.29, 16.4.5.",
+   "action": "If your project has an older version, run npm install next@latest, and then run your tests.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w17d4"
+  },
+  {
+   "date": "2026-11-19",
+   "title": "next: Next.js: Cross-client response injection and disclosure in self-hosted Next.js applications forwarding fetched responses",
+   "url": "https://github.com/advisories/GHSA-pc58-hwjq-p385",
+   "source": "GitHub security advisories",
+   "summary": "Severity: medium. Repaired in version 15.5.29, 16.4.5.",
+   "action": "If your project has an older version, run npm install next@latest, and then run your tests.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w17d4"
+  },
+  {
+   "date": "2026-11-19",
+   "title": "next: Next.js: Cross-user cache disclosure and poisoning in Next.js use cache with binary arguments",
+   "url": "https://github.com/advisories/GHSA-rhh4-g77r-r9qj",
+   "source": "GitHub security advisories",
+   "summary": "Severity: medium. Repaired in version 16.4.5.",
+   "action": "If your project has an older version, run npm install next@latest, and then run your tests.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w17d4"
+  },
+  {
+   "date": "2026-11-19",
+   "title": "next: Next.js: Cache poisoning of shared fallback shells in Cache Components via request-supplied placeholder route params",
+   "url": "https://github.com/advisories/GHSA-vvgp-ww4w-46vf",
+   "source": "GitHub security advisories",
+   "summary": "Severity: medium. Repaired in version 16.4.5.",
+   "action": "If your project has an older version, run npm install next@latest, and then run your tests.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w17d4"
+  },
+  {
+   "date": "2026-11-12",
+   "title": "pillow: Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data",
+   "url": "https://github.com/advisories/GHSA-wqgw-9xfh-qf2g",
+   "source": "GitHub security advisories",
+   "summary": "Severity: medium. Repaired in version 13.0.0.",
+   "action": "If your project has an older version, run uv add 'pillow>=13.0.0', and then run your tests.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w06d1"
+  },
+  {
+   "date": "2026-11-12",
+   "title": "pillow: Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size",
+   "url": "https://github.com/advisories/GHSA-xcvg-w56q-r89m",
+   "source": "GitHub security advisories",
+   "summary": "Severity: high. Repaired in version 13.0.0.",
+   "action": "If your project has an older version, run uv add 'pillow>=13.0.0', and then run your tests.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w06d1"
+  },
+  {
+   "date": "2026-11-09",
+   "title": "@anthropic-ai/claude-code: Claude Code: TOCTOU Race in Edit Tool Allows File Writes Outside the Workspace",
+   "url": "https://github.com/advisories/GHSA-5xjx-9qx6-jcrv",
+   "source": "GitHub security advisories",
+   "summary": "Severity: high. Repaired in version 2.1.251.",
+   "action": "If your project has an older version, run npm install @anthropic-ai/claude-code@latest, and then run your tests.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w18d3"
+  },
+  {
+   "date": "2026-10-30",
+   "title": "pypdf: pypdf has possible infinite loop when hitting EOF in standard xref table during trailer search",
+   "url": "https://github.com/advisories/GHSA-5849-834g-hvw5",
+   "source": "GitHub security advisories",
+   "summary": "Severity: high. Repaired in version 6.21.4.",
+   "action": "If your project has an older version, run uv add 'pypdf>=6.21.4', and then run your tests.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w06d1"
+  },
+  {
+   "date": "2026-10-30",
+   "title": "pypdf: pypdf has possible large memory usage when parsing page tree",
+   "url": "https://github.com/advisories/GHSA-cggf-277g-3q54",
+   "source": "GitHub security advisories",
+   "summary": "Severity: high. Repaired in version 6.21.4.",
+   "action": "If your project has an older version, run uv add 'pypdf>=6.21.4', and then run your tests.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w06d1"
+  },
+  {
+   "date": "2026-10-30",
+   "title": "pypdf: pypdf has possible infinite loop when cloning dictionaries",
+   "url": "https://github.com/advisories/GHSA-mfr5-77xh-9j7h",
+   "source": "GitHub security advisories",
+   "summary": "Severity: high. Repaired in version 6.21.4.",
+   "action": "If your project has an older version, run uv add 'pypdf>=6.21.4', and then run your tests.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w06d1"
+  },
+  {
+   "date": "2026-10-28",
+   "title": "langgraph: LangGraph: Unencoded identifiers in LangGraph SDK v3 streaming can redirect authenticated GET requests",
+   "url": "https://github.com/advisories/GHSA-3fx2-cqw9-xr3c",
+   "source": "GitHub security advisories",
+   "summary": "Severity: medium. Repaired in version 1.2.14.",
+   "action": "If your project has an older version, run uv add 'langgraph>=1.2.14', and then run your tests.",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ],
+   "lesson": "w09d1"
   }
  ]
 }
