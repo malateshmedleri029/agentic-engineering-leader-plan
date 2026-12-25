@@ -3,7 +3,7 @@
 const R=(s,...v)=>String.raw(s,...v).replaceAll("@@{","$"+"{"); // write @@{ for a literal ${
 const LABS={
 w01d1:{min:50,have:"The ten steps on the Set up page, done once. No AWS account yet.",t:[
-["Install uv and create the project","Run these in your learn folder from the Set up page. The last line opens the new project in VS Code. Use that window for every lab in weeks 1 to 6.",R`uv init --package fde-lab
+["Install uv and create the project","Run these in your learn folder from the Set up page. The last line opens the project in VS Code, so leave it out if you work only in Claude Code. Use this folder for every lab until the AgentCore lessons.",R`uv init --package fde-lab
 cd fde-lab
 uv add --dev ruff mypy pytest
 mkdir -p tests data papers
@@ -775,7 +775,7 @@ w02d7:{min:60,have:"The Toolformer paper, linked above.",t:[
 - Weakness:
 - Use to me:`,""],
 ["Leadership page","Write one page on this week's leadership theme.","",""]]},
-w03d1:{min:50,have:"Your AWS account from week 2. Expected cost today: none.",t:[
+w03d1:{min:50,have:"Your AWS account from the lessons on the agent loop. Expected cost today: none.",t:[
 ["Sign in and name things","A tag on everything makes cost and clean-up simple.",R`aws login
 export AWS_REGION=us-east-1
 export ACCOUNT_ID=$(aws sts get-caller-identity --query Account --output text)
@@ -783,7 +783,7 @@ echo $ACCOUNT_ID`,"Your 12-digit account number."],
 ["Check the budget from the terminal","",R`aws budgets describe-budgets --account-id $ACCOUNT_ID \
   --query "Budgets[].{name:BudgetName,limit:BudgetLimit.Amount,spent:CalculatedSpend.ActualSpend.Amount}" --output table`,"Your $25 budget and what you have spent."],
 ["Add a forecast alert","In the console, edit the budget. Add an alert for when forecasted cost passes 100 percent, sent to your email.","","Two kinds of alert: actual and forecast."],
-["Write a stock-take script","Run it every Saturday. It lists what can cost money.",R`# file: scripts/whats_running.sh
+["Write a stock-take script","Run it once a week. It lists what can cost money.",R`# file: scripts/whats_running.sh
 #!/usr/bin/env bash
 set -euo pipefail
 echo "== ECS services"
@@ -839,7 +839,7 @@ aws iam put-role-policy --role-name claims-api-task \
   --query "EvaluationResults[].[EvalActionName,EvalDecision]" --output table`,"InvokeModel is allowed. The other two are implicitDeny."],
 ["Explain it","Write one sentence for each permission: why it is needed. Then commit.",R`git add -A && git commit -m "Least-privilege role for the claims API"`,""]],
 quiz:["A policy doesn't mention s3:GetObject. What happens?",["It is denied","It is allowed","It asks you"],0,"IAM denies by default. Access needs an explicit allow."]},
-w03d3:{min:75,have:"Docker running, and the image from week 1. A load balancer and container cost money by the hour, so finish with the clean-up task.",t:[
+w03d3:{min:75,have:"Docker running, and the image from the lessons on Python. A load balancer and container cost money by the hour, so finish with the clean-up task.",t:[
 ["Add a simple key check","Anonymous callers are refused. In api.py, add these lines, and add dependencies=[Depends(check_key)] to the three claims routes' decorators. Leave /health open.",R`import os
 from fastapi import Depends, Header
 
@@ -985,7 +985,7 @@ aws logs put-metric-filter --log-group-name /claims-desk/lab --filter-name faile
   --metric-transformations metricName=FailedExtractions,metricNamespace=ClaimsDesk,metricValue=1`,"Run send_logs.py again. In a few minutes, CloudWatch Metrics shows ClaimsDesk."],
 ["Race the clock","Ask someone to change one value in send_logs.py without telling you. Find what changed in under two minutes, using only Logs Insights. Then commit.","",""]],
 quiz:["Every call returns 200, yet customers get wrong answers. What was missing from the logs?",["Decisions and their inputs","More servers","Longer retention"],0,"Agents can fail politely. Log what was decided, and on what evidence."]},
-w03d6:{min:110,have:"The API, the agent, Docker, and the roles from day 3.",t:[
+w03d6:{min:110,have:"The API, the agent, Docker, and the roles from the lesson Deploy a container.",t:[
 ["Add an agent route","The question goes in, and the answer, steps and trace come out.",R`from pydantic import BaseModel, Field
 from fde_lab.agent import run
 
@@ -997,7 +997,7 @@ def ask_agent(body: Question) -> dict[str, object]:
     outcome = run(body.question, max_steps=6, log=lambda line: log("tool", detail=line))
     return {"answer": outcome["answer"], "steps": outcome["steps"], "tokens": outcome["tokens"]}`,"It works locally with your own AWS sign-in."],
 ["Test it without AWS","Replace run with a fake in the test, using pytest's monkeypatch. Check that a missing key returns 401.",R`uv run pytest -q`,"All tests pass."],
-["Build, push and deploy version 2","Repeat the push from day 3 with the tag v2. Read the key from Secrets Manager, then run the Express Mode command again with $REPO:v2.",R`export API_KEY=$(aws secretsmanager get-secret-value --secret-id claims-desk/api-key --query SecretString --output text)
+["Build, push and deploy version 2","Repeat the push from the lesson Deploy a container, with the tag v2. Read the key from Secrets Manager, then run the Express Mode command again with $REPO:v2.",R`export API_KEY=$(aws secretsmanager get-secret-value --secret-id claims-desk/api-key --query SecretString --output text)
 docker build --platform linux/amd64 -t $REPO:v2 . && docker push $REPO:v2`,"The container calls Bedrock with its own role, not with your sign-in."],
 ["Ask it from outside","",R`curl -s $URL/ask -H "X-API-Key: $API_KEY" -H "Content-Type: application/json" \
   -d '{"question":"What is the deductible in dollars on policy P-100?"}'`,"An answer of $4,000, with steps and tokens."],
@@ -1026,7 +1026,7 @@ aws sts get-caller-identity --profile prod`,"Both show assumed-role. Neither sho
 ["Try to break the rule","",R`aws s3 mb s3://should-fail-$RANDOM --profile prod`,"AccessDenied. That is success."],
 ["Write it down","List each human role and each workload role from last week. Note who can become it, and for how long. Then commit.","",""]],
 quiz:["Why separate development and production accounts?",["It is cheaper","A mistake in one can't reach the other","Bedrock requires it"],1,"An account is a strong boundary, so it limits the damage from mistakes and attacks."]},
-w04d2:{min:55,have:"The extraction set from week 2.",t:[
+w04d2:{min:55,have:"The extraction set from the lessons on the agent loop.",t:[
 ["Score two models","In extract.py, add a model argument and pass it to ask. In score_extract.py, loop over LITE and PRO, and record total time and tokens.",R`from fde_lab.llm import LITE, PRO
 
 for model in (LITE, PRO):
@@ -1261,7 +1261,7 @@ resource "aws_iam_role" "deploy" {
   })
 }
 
-# Broad for learning. In week 11 you will replace this with exact permissions.
+# Broad for learning. In the lessons on secure agents you will replace this with exact permissions.
 resource "aws_iam_role_policy_attachment" "deploy" {
   role       = aws_iam_role.deploy.name
   policy_arn = "arn:aws:iam::aws:policy/AdministratorAccess"
@@ -1338,7 +1338,7 @@ print("scores ", [round(s, 3) for s in scores])
 print("weights", [round(w, 3) for w in weights])
 print("output ", [round(o, 3) for o in output])`,"Weights of about 0.67 and 0.33."],
 ["Draw it","From memory, draw scaled dot-product attention with Q, K, V and their shapes. Check it against the paper.","",""],
-["List five questions","Save them. You will answer them in week 19.",R`# file: papers/attention.md
+["List five questions","Save them. You will answer them in the lessons on the inside of a model.",R`# file: papers/attention.md
 # Attention, first reading
 1.
 2.

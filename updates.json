@@ -1,7 +1,127 @@
 {
  "checked": "December 25, 2026",
- "note": "5 updates loaded to start.",
+ "note": "",
  "updates": [
+  {
+   "date": "2026-12-25",
+   "area": "Guardrails",
+   "topic": "Guardrails",
+   "title": "A popular injection filter missed all 87 realistic attacks",
+   "summary": "A security report says that Prompt Guard 2 finds most public test attacks, but none of 87 realistic poisoned tool descriptions at its normal setting.",
+   "action": "Test your own guard with attacks that you wrote yourself, as in the lesson Guard what goes in.",
+   "url": "https://labs.cloudsecurityalliance.org/research/frontier-ready-daily-20261225",
+   "source": "Cloud Security Alliance Labs"
+  },
+  {
+   "date": "2026-12-24",
+   "area": "Memory",
+   "topic": "Memory",
+   "title": "New small models that only write memories",
+   "summary": "MemoraX released open models that turn an agent's history into short, traceable memory entries.",
+   "action": "Compare their five fields with your own memory rules in the lesson Memory.",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-24-2026-ai-security-and",
+   "source": "AI News newsletter"
+  },
+  {
+   "date": "2026-12-21",
+   "area": "Gen AI",
+   "topic": "Gen AI",
+   "title": "Claude Opus 5.6 and Sonnet 5.6 are out",
+   "summary": "Anthropic released both models on December 21.",
+   "action": "Run your golden set on a new model before you switch, as in the lesson Safe release.",
+   "url": "https://www.evertune.ai/resources/ai-model-tracker",
+   "source": "AI model tracker"
+  },
+  {
+   "date": "2026-12-18",
+   "area": "MCP",
+   "topic": "MCP",
+   "title": "MCP servers can now bring skills into Claude",
+   "summary": "A server can send instructions together with its tools. The MCP extension behind it is still in beta.",
+   "action": "Think about which instructions your connector hub would send, and who may change them.",
+   "url": "https://www.matthewswong.com/en/blog/mcp-2026-year-in-review/",
+   "source": "MCP year in review"
+  },
+  {
+   "date": "2026-12-17",
+   "area": "MCP",
+   "topic": "MCP",
+   "title": "The official Swift SDK for MCP is ready for real use",
+   "summary": "It fully supports the stateless 2026-07-28 version of the protocol that you learn here.",
+   "action": "Good to know if your company builds iPhone apps.",
+   "url": "https://blog.modelcontextprotocol.io/",
+   "source": "MCP blog"
+  },
+  {
+   "date": "2026-12-15",
+   "area": "MCP",
+   "topic": "MCP",
+   "title": "The MCP registry lists more than 94,000 servers",
+   "summary": "A year ago there were about 2,000. The official projects also published 156 security advisories this year.",
+   "action": "Never connect to a server only because it is listed. Use the checks from the lesson Authorization.",
+   "url": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+   "source": "MCP enterprise guide"
+  },
+  {
+   "date": "2026-12-11",
+   "area": "Gen AI",
+   "topic": "Gen AI",
+   "title": "OpenAI released GPT-6.3 Astra",
+   "summary": "It is OpenAI's new main model, at the same price as the one before it.",
+   "action": "Add one non-Amazon model to your cost table when you compare models.",
+   "url": "https://projectcozy.me/blog/ai-model-releases-december-2026",
+   "source": "AI model releases, December"
+  },
+  {
+   "date": "2026-12-08",
+   "area": "Memory",
+   "topic": "Memory",
+   "title": "Agent memory leaves preview at UiPath",
+   "summary": "Agents can look back at earlier results and at the corrections that people made, and several agents can share one memory.",
+   "action": "Notice the idea: corrections become memory. Compare it with your rule review screen.",
+   "url": "https://docs.uipath.com/agents/automation-cloud/latest/release-notes/december-2026",
+   "source": "UiPath release notes"
+  },
+  {
+   "date": "2026-12-08",
+   "area": "Agents",
+   "topic": "Agents",
+   "title": "Salesforce gives each agent its own identity",
+   "summary": "Each agent gets its own limited access and its own audit trail. Shared agent memory was announced too.",
+   "action": "This is the lesson Agent identity, sold as a product. Use it as an argument at work.",
+   "url": "https://aiagentstore.ai/ai-agent-news/topic/human-ai-synergy/2026-12-08/detailed",
+   "source": "Agent news, week of December 8"
+  },
+  {
+   "date": "2026-12-04",
+   "area": "Guardrails",
+   "topic": "Guardrails",
+   "title": "Why prompt guardrails aren't enough",
+   "summary": "Two studies show agents that ignored their prompts. Access rules outside the model could stop them and leave a record.",
+   "action": "Send this to a colleague before you start the security lessons.",
+   "url": "https://www.techrepublic.com/article/news-ai-agent-security-prompt-guardrails/",
+   "source": "TechRepublic"
+  },
+  {
+   "date": "2026-12-01",
+   "area": "Vector",
+   "topic": "Vector",
+   "title": "Vectors are becoming a normal data type",
+   "summary": "Redis reports that special vector databases lose ground, while normal databases and cheap storage such as S3 add vector search. Redis sells one of these databases.",
+   "action": "This supports the choice of Postgres with pgvector in this course.",
+   "url": "https://redis.io/blog/vector-search-database-news-2026-guide/",
+   "source": "Redis blog"
+  },
+  {
+   "date": "2026-12-01",
+   "area": "Gen AI",
+   "topic": "Gen AI",
+   "title": "Amazon released Ergo, an open model",
+   "summary": "It is a very large model with open weights.",
+   "action": "Check if Bedrock offers it before you plan with it.",
+   "url": "https://projectcozy.me/blog/ai-model-releases-december-2026#ergo",
+   "source": "AI model releases, December"
+  },
   {
    "date": "2026-12-01",
    "area": "AWS",
@@ -28,6 +148,16 @@
    "action": "Include it in your build-or-buy brief in week 9.",
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
    "source": "AWS blog"
+  },
+  {
+   "date": "2026-11-24",
+   "area": "RAG",
+   "topic": "RAG",
+   "title": "You may not need a separate vector database",
+   "summary": "A guide compares pgvector with Amazon S3 Vectors, which holds up to two billion vectors in one index.",
+   "action": "Read it before the lesson Embeddings and pgvector, and write when you would switch.",
+   "url": "https://obot.ai/resources/learning-center/vector-databases-retrieval-augmented-generation-how-to-choose/",
+   "source": "Obot learning center"
   },
   {
    "date": "2026-07-28",

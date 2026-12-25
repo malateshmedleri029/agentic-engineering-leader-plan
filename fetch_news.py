@@ -1,0 +1,98 @@
+"""Reads public feeds once a day and writes news.json. Uses only Python's standard library. Headlines link to the original page."""
+import json
+import re
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import UTC, datetime, timedelta
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+FEEDS = [
+    ("AWS What's New", "https://aws.amazon.com/about-aws/whats-new/recent/feed/", True),
+    ("AWS Machine Learning blog", "https://aws.amazon.com/blogs/machine-learning/feed/", True),
+    ("MCP blog", "https://blog.modelcontextprotocol.io/index.xml", False),
+    ("MCP Python SDK", "https://github.com/modelcontextprotocol/python-sdk/releases.atom", False),
+    ("Strands Agents", "https://github.com/strands-agents/sdk-python/releases.atom", False),
+    ("pgvector", "https://github.com/pgvector/pgvector/tags.atom", False),
+    ("LangGraph", "https://github.com/langchain-ai/langgraph/releases.atom", False),
+    ("OpenAI", "https://openai.com/news/rss.xml", True),
+    ("Google DeepMind", "https://deepmind.google/blog/rss.xml", True),
+    ("Hugging Face", "https://huggingface.co/blog/feed.xml", True),
+    ("Simon Willison", "https://simonwillison.net/atom/everything/", True),
+    ("arXiv: agents and retrieval", "https://export.arxiv.org/api/query?search_query=all:%22LLM+agents%22+OR+all:%22retrieval-augmented%22+OR+all:%22prompt+injection%22"
+     "&sortBy=submittedDate&sortOrder=descending&max_results=25", True),
+]
+TOPICS = {
+    "MCP": r"\bmcp\b|model context protocol", "RAG": r"\brag\b|retriev|knowledge base", "Vector": r"vector|embedding|rerank",
+    "Memory": r"\bmemory\b|memories", "Guardrails": r"guardrail|prompt injection|jailbreak|red.?team|agent security|sandbox",
+    "Agents": r"\bagents?\b|agentic|agentcore|bedrock|langgraph|strands",
+    "Gen AI": r"\bllms?\b|gpt|claude|gemini|\bnova\b|llama|qwen|mistral|generative|foundation model|language model",
+}
+DAYS, MOST, PER_SOURCE = 21, 80, 10
+
+
+def text(node: ET.Element, *names: str) -> str:
+    for child in node:
+        if child.tag.rsplit("}", 1)[-1] in names and (child.text or "").strip():
+            return re.sub(r"\s+", " ", (child.text or "").strip())
+    return ""
+
+
+def link(node: ET.Element) -> str:
+    for child in node:
+        if child.tag.rsplit("}", 1)[-1] == "link":
+            url = child.get("href") or (child.text or "").strip()
+            if url and child.get("rel", "alternate") == "alternate":
+                return url.replace("http://arxiv.org", "https://arxiv.org")
+    return ""
+
+
+def when(raw: str) -> datetime | None:
+    try:
+        made = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+    except ValueError:
+        try:
+            made = parsedate_to_datetime(raw)
+        except (TypeError, ValueError):
+            return None
+    return made if made.tzinfo else made.replace(tzinfo=UTC)
+
+
+def read(source: str, body: bytes, choosy: bool, now: datetime) -> list[dict[str, object]]:
+    out = []
+    for node in ET.fromstring(body).iter():
+        if node.tag.rsplit("}", 1)[-1] not in ("item", "entry"):
+            continue
+        title, url, made = text(node, "title"), link(node), when(text(node, "pubDate", "published", "updated", "date"))
+        if not (title and url.startswith("https://") and made) or not now - timedelta(days=DAYS) < made < now + timedelta(days=1):
+            continue
+        if re.search(r"(?:\d|[.-])(a|b|rc|dev|alpha|beta)\.?\d+$", title):  # early test releases aren't news
+            continue
+        topics = [name for name, pattern in TOPICS.items() if re.search(pattern, title, re.IGNORECASE)]
+        if choosy and not topics:
+            continue
+        name = f"{source} {title}" if re.fullmatch(r"v?\d[\w.]*", title) else title
+        out.append({"date": made.date().isoformat(), "title": name[:160], "url": url, "source": source, "topic": topics or ["MCP" if "MCP" in source else "Vector" if source == "pgvector" else "Agents"]})
+    return sorted(out, key=lambda i: str(i["date"]), reverse=True)[:PER_SOURCE]
+
+
+def main() -> None:
+    now, items, broken = datetime.now(UTC), [], []
+    for source, url, choosy in FEEDS:
+        try:
+            request = urllib.request.Request(url, headers={"User-Agent": "learning-plan-news (github.com/malateshmedleri029)"})
+            with urllib.request.urlopen(request, timeout=30) as reply:
+                items += read(source, reply.read(), choosy, now)
+        except Exception as exc:  # noqa: BLE001 - one broken feed must not stop the others
+            broken.append(f"{source}: {type(exc).__name__}")
+    print(f"{len(items)} items. Not reached: {', '.join(broken) or 'none'}")
+    file = Path(sys.argv[1] if len(sys.argv) > 1 else "news.json")
+    if not items:
+        sys.exit("No feed answered, so the old file stays.")
+    items.sort(key=lambda i: str(i["date"]), reverse=True)
+    file.write_text(json.dumps({"checked": now.strftime("%B %-d, %Y"), "items": items[:MOST]}, indent=1, ensure_ascii=False) + "\n")
+
+
+if __name__ == "__main__":
+    main()

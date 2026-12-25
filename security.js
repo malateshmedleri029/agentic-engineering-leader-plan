@@ -1,7 +1,7 @@
-// Security track: seven extra lessons on guardrails that run outside the agent. Take them any time after week 11. Adds itself to every course table.
+// Security track: seven extra lessons on guardrails that run outside the agent. Take them any time after the lessons on secure agents. Adds itself to every course table.
 {const w=30;
 LINKS.gr=["Amazon Bedrock Guardrails","https://aws.amazon.com/bedrock/guardrails/"];LINKS.acp=["AWS: policy outside the agent","https://aws.amazon.com/blogs/machine-learning/secure-ai-agents-with-policy-in-amazon-bedrock-agentcore/"];LINKS.owa=["OWASP Top 10 for Agentic Applications","https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"];LINKS.camel=["Defeating Prompt Injections by Design","https://arxiv.org/abs/2503.18813"];LINKS.cedar=["Cedar policy language","https://docs.cedarpolicy.com/"];
-PHASES.push(["Security track","Guardrails outside the agent, for any time after week 11"]);
+PHASES.push(["Security track","Guardrails outside the agent, for any time after the lessons on secure agents"]);
 WEEKS.push([6,"Guardrails outside the agent","An agent can't pass your rules, even when it has been fooled.",[
 ["Map the walls","Threats, control points, and what to do when a control fails.","Write one policy table and 48 test cases before you build any guardrail.","Each risk has a control, a place and an owner.","owa"],
 ["Guard what goes in","Hidden text, prompt attacks and personal data.","Check every message, file and tool result before the model sees it.","Attacks are stopped, and normal messages still pass.","gr"],
@@ -30,7 +30,7 @@ solve:"Put the important rules where no agent can reach them, and prove with tes
 how:["Write what must never happen, and who owns each rule.","Check all text before the model sees it.","Check each action against written policy, with no as the default.","Move keys and tools into a separate service, and close every other way out.","Attack it, measure it, and practise switching it off."],
 know:["Attacks that caused harm: none","Good requests stopped by mistake","Added delay for each request"],no:"It does not make a model honest. It limits what a fooled model can do."});
 Object.assign(LABS,{
-w31d1:{min:60,have:"The fde-lab project after week 11. No AWS cost today.",t:[
+w31d1:{min:60,have:"The fde-lab project after the lessons on secure agents. No AWS cost today.",t:[
 ["Write what must never happen","List five events that would end up in the news. For example: an agent pays a new account, or sends one customer's file to another. Use plain words, and no technology.","","Five sentences that a board member understands."],
 ["Find the places where a wall could stand","Draw one request from start to end. Mark three places: before the model reads, before a tool acts, and before a person receives something. For each event on your list, choose the latest place that could still stop it.","","Each event has at least one place."],
 ["Fill in the policy table","The last two columns matter most. Decide now what happens when the check itself is broken.",R`# file: docs/guardrail-policy.md
@@ -525,7 +525,7 @@ git add -A && git commit -m "Guard service, and an agent with no keys"`,"The age
 quiz:["An attacker controls the agent completely. What can they still do?",["Anything, because agents are powerful","Only what the guard permits for this claim","Read the AWS keys"],1,"That is the goal. Assume that the agent is lost, and check that the damage is small."]},
 w31d5:{min:75,have:"The UnderwritingAgent project, AWS sign-in and ACCOUNT_ID. This creates paid AWS resources, so finish the last task.",t:[
 ["Compare the two options on paper","Your own service, or AgentCore Gateway with Policy. AWS describes the second as policy enforced outside the agent, before a tool is called. List what you'd stop running yourself, and what stays your job: the rules, the facts, the tests and the owner.","","Two columns, and a guess at which you'd choose for work."],
-["Create the payment tool","Work with Claude Code. This small Lambda only pretends to pay. Its role is the claims-intake role from week 4 if you still have it, or a new one with basic logging.",R`# file: lambda/pay.py
+["Create the payment tool","Work with Claude Code. This small Lambda only pretends to pay. Its role is the claims-intake role from the lessons on events and Terraform if you still have it, or a new one with basic logging.",R`# file: lambda/pay.py
 def handler(event, _context):
     return {"paid": event.get("dollars"), "to": event.get("to"), "note": "This is a lab. No money moved."}
 
@@ -655,7 +655,7 @@ rm data/STOP`,"The agent stops at once, with: all agents are stopped."],
 w31d7:{min:60,have:"The CaMeL paper, linked below.",t:[
 ["Predict","Read only the title and abstract. Write one sentence: how can a system stay safe when the model itself can be fooled?","",""],
 ["Read in three passes","Look for two ideas: a trusted model that plans, and a second one that reads strangers' text but can't use tools. Also look for the price. It solves fewer tasks than an agent with no protection.","",""],
-["Redesign one flow","Take your status update from day 4 of this track. The plan is fixed before any document is read: read the claim, fill three fields, send a template to the address on file. Now a hidden instruction can change a field, but never a step. Draw it, and list what customers lose.","","A drawing where no arrow goes from the document to the choice of the next step."],
+["Redesign one flow","Take your status update from the lesson Put the wall in another process. The plan is fixed before any document is read: read the claim, fill three fields, send a template to the address on file. Now a hidden instruction can change a field, but never a step. Draw it, and list what customers lose.","","A drawing where no arrow goes from the document to the choice of the next step."],
 ["Write your note","",R`# file: papers/camel.md
 # Defeating prompt injections by design
 - Claim:

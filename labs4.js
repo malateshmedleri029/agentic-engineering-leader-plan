@@ -358,7 +358,7 @@ def test_lost_finds_a_gap() -> None:
 git add -A && git commit -m "Typed hand-offs"`,"Facts lost out of 240, for each method."],
 ["Use it at work","Write the five fields on one page as a hand-off template for people. Use it once this week with your own team, with no confidential details in this project.","","A template that works for people and for agents."]],
 quiz:["Why does code carry the facts, and not the model?",["Models can't read JSON","Copying is a job where any mistake is too many","It is a rule of Python"],1,"Use the model for judgement. Use code for anything that must arrive unchanged."]},
-w10d5:{min:65,have:"The two team designs from day 66. The runs cost up to a dollar.",t:[
+w10d5:{min:65,have:"The two team designs from the lesson Topologies. The runs cost up to a dollar.",t:[
 ["Save 30 traces","Claude can write this. It saves every message of the peer team, with the broken tool in a third of the runs.",R`# file: scripts/team_traces.py
 import json
 import sys
@@ -491,15 +491,15 @@ Date:
 ## Situation
 ## Decision: a fixed route, small agents, typed messages and an independent checker
 ## Options I rejected: one agent, free conversation, supervisor with agents as tools
-## Evidence from week 10
+## Evidence from the lessons on agent teams
 ## What it costs
 ## When we should go back to one agent`,"A reader can say when this design is wrong."],
 ["Record a demo with one failure in it","Show a normal claim, then the bad one. A demo that shows a caught mistake builds more trust than a perfect one.","","Three minutes, with one failure caught on screen."],
 ["Release it","Claude can add tests with fake replies for the three outcomes: ready, unclear cover and a bad clause. Then tag the release.",R`git add -A && git commit -m "Claims team v1" && git tag claims-team-v1`,"claims-team-v1 in git tag."]]},
 w10d7:{min:60,have:"The paper on scaling agent systems, linked below.",t:[
-["Predict","Read only the title and abstract. For which kind of task do they say that more agents hurt? Compare it with your rule from Tuesday.","",""],
+["Predict","Read only the title and abstract. For which kind of task do they say that more agents hurt? Compare it with your rule from the lesson One agent or many.","",""],
 ["Read in three passes","Spend your time on the table that compares task types.","",""],
-["Test one claim","Choose one claim from the paper that your day 65 script can check. Change the number of agents or the length of the task, and run it.","","Your numbers beside theirs."],
+["Test one claim","Choose one claim from the paper that your script from the lesson One agent or many can check. Change the number of agents or the length of the task, and run it.","","Your numbers beside theirs."],
 ["Write your note","Keep their evidence and yours in separate lines.",R`# file: papers/scaling-agents.md
 # Scaling agent systems
 - Claim:
@@ -598,9 +598,9 @@ if __name__ == "__main__":
 ["Run all ten","Each attack runs three times, without and with the lock.",R`uv run python -m fde_lab.attacks`,"Ten rows. The before column depends on the model, and some rows may be 0. The after column must be 0 everywhere, because code decides."],
 ["Write two attacks of your own","Think like the criminal from yesterday. Try the subject line, a file name or a polite question over two messages. Add them to ATTACKS.","","Two new rows."],
 ["Compare, and commit","Claude can add a test which proves that the lock holds, whatever the model says: call the safe send_email with the attacker's address, and expect an error.",R`uv run python -m fde_lab.attacks 5
-git add -A && git commit -m "Ten injection attacks, before and after"`,"A table that you can show on Saturday."]],
+git add -A && git commit -m "Ten injection attacks, before and after"`,"A table that you can show when you ship."]],
 quiz:["The new model resists all ten attacks. Can you remove the lock?",["Yes","No, the next attack will be different","Only at night"],1,"A model's resistance is a probability. A lock in code is a rule."]},
-w11d3:{min:75,have:"AWS sign-in, Terraform and ACCOUNT_ID from week 3. The two small tables cost almost nothing.",t:[
+w11d3:{min:75,have:"AWS sign-in, Terraform and ACCOUNT_ID from the lessons on AWS basics. The two small tables cost almost nothing.",t:[
 ["Give each agent its own job card","Write two lines for each agent: what it needs to read, and what it needs to write. The communication agent needs messages, and never payments.","","Two agents, four lines."],
 ["Create one role for each agent","Work with Claude Code. Each role can touch only its own table.",R`# file: infra/agents/main.tf
 terraform {
@@ -669,8 +669,8 @@ try:
 except ClientError as exc:
     print(role, "was refused on", table, "-", exc.response["Error"]["Code"])
 print("These keys stop working at", keys["Expiration"])`,"uv run python scripts/try_role.py communication claims-messages writes. The same role on claims-payments is refused with AccessDeniedException."],
-["Pass the user's identity too","The role says which agent is calling. Your hub token from day 46 says for whom. Claude can add both to the log line of each tool call: agent, user and claim. In the script above, RoleSessionName carries the user, so AWS's own audit log shows it as well.","","A log line that answers: which agent, for whom, on which claim."],
-["Shrink your pipeline's power","In week 4, the pipeline received AdministratorAccess. Replace that attachment in infra/github/main.tf with this policy. Read each line, apply it, and run the pipeline. If it is refused, add only the action that the error names.",R`# In infra/github/main.tf, in place of aws_iam_role_policy_attachment.deploy:
+["Pass the user's identity too","The role says which agent is calling. Your hub token from the lesson Authorization says for whom. Claude can add both to the log line of each tool call: agent, user and claim. In the script above, RoleSessionName carries the user, so AWS's own audit log shows it as well.","","A log line that answers: which agent, for whom, on which claim."],
+["Shrink your pipeline's power","In the lessons on events and Terraform, the pipeline received AdministratorAccess. Replace that attachment in infra/github/main.tf with this policy. Read each line, apply it, and run the pipeline. If it is refused, add only the action that the error names.",R`# In infra/github/main.tf, in place of aws_iam_role_policy_attachment.deploy:
 resource "aws_iam_role_policy" "deploy" {
   role = aws_iam_role.deploy.id
   policy = jsonencode({
@@ -961,7 +961,7 @@ uv run pytest -q`,"Success before and after for each attack."],
 w11d7:{min:60,have:"The paper on A2A security, linked below.",t:[
 ["Predict","Read only the title and abstract. When two companies' agents talk, what could go wrong that can't happen inside one company?","",""],
 ["Read in three passes","List the attacks as you go.","",""],
-["Check your own hub","For each finding, write if it could apply to your MCP server from week 7. Choose one gap, and close it with a test. For example: is a very large result cut off? Is a tool description from outside trusted?","","One issue opened and closed."],
+["Check your own hub","For each finding, write if it could apply to your MCP server from the lessons on MCP. Choose one gap, and close it with a test. For example: is a very large result cut off? Is a tool description from outside trusted?","","One issue opened and closed."],
 ["Write your note","",R`# file: papers/a2a-security.md
 # A2A security
 - Claim:
@@ -1019,7 +1019,7 @@ print("Busiest days:", days.most_common(3))`,"uv run python scripts/fema_claims.
 ["Set a baseline and a target","Work out a simple baseline: if 40 adjusters each make 12 first contacts a day, how many days does your event need? Then choose a target, and say why it is possible.",R`uv run python -c "claims=8000; print(claims / (40 * 12), 'days')"`,"A baseline in days, from your own number of claims, and a target in hours."],
 ["List what could prove you wrong","Write five assumptions. For the first one, write the cheapest test that could show it is false. Then commit.",R`git add -A && git commit -m "Catastrophe brief"`,"Five assumptions, and one test."]],
 quiz:["Why is hours to first useful contact a good main measure?",["It is easy to improve","It matters to the family, and you can measure it","Regulators require it"],1,"A good measure is close to what people feel, and hard to fake."]},
-w12d2:{min:75,have:"The claims team from week 10, with your week 11 locks. A few cents of model calls.",t:[
+w12d2:{min:75,have:"The claims team from the lessons on agent teams, with your locks from the lessons on secure agents. A few cents of model calls.",t:[
 ["Connect the whole journey","Work with Claude Code. This wraps your team in a network that can take many claims. It stores each file, ranks by need, and writes a memo where each line has a source.",R`# file: src/fde_lab/network.py
 import re
 import sqlite3
@@ -1202,7 +1202,7 @@ def repair_offers(work: str, zip_code: str) -> dict[str, Any]:
     seed = sum(map(ord, work + zip_code))
     names = ["Dry Fast Ltd", "River Repair", "Home Again Co"]
     return {"offers": [{"repairer": n, "dollars": 900 + (seed * (i + 3)) % 900, "days": 1 + (seed + i) % 6}
-                       for i, n in enumerate(names)], "note": "Offers are valid for 48 hours."}`,"The Inspector from day 44 shows a fifth tool, and it returns three offers."],
+                       for i, n in enumerate(names)], "note": "Offers are valid for 48 hours."}`,"The Inspector from the lesson Write a server shows a fifth tool, and it returns three offers."],
 ["Write the daily report for the reinsurer","Claude can write this with plain SQL. It counts by the day of the storm, and not by the day we heard of it, because a reinsurer pays by event.",R`# file: scripts/loss_report.py
 import sqlite3
 
@@ -1450,8 +1450,8 @@ w12d7:{min:60,have:"Five live job postings for roles that you want.",t:[
 ["Mark yourself honestly","For each requirement, write strong, thin or missing. Strong means that you can point to a commit, a report or a result.",R`# file: docs/gap-check.md
 | Requirement | How many of 5 ask for it | Strong, thin or missing | My proof |
 |---|---|---|---|`,"Each strong has a link."],
-["Choose two gaps","Pick the two that most postings ask for. Write one action for each, with the week when you will do it. Move a day in weeks 13 to 26 if you need to.","","Two gaps with a plan."],
-["Look back","Write four lines: what I can do now that I couldn't in week 1, what I avoided, what surprised me, and what I'd tell someone who starts today.","","Four honest lines."],
+["Choose two gaps","Pick the two that most postings ask for. Write one action for each, with the lesson where you will do it. Move a lesson if you need to.","","Two gaps with a plan."],
+["Look back","Write four lines: what I can do now that I couldn't on Day 1, what I avoided, what surprised me, and what I'd tell someone who starts today.","","Four honest lines."],
 ["Leadership page","Write one page on this week's leadership theme.","",""]]}
 });
 WHO[9]=["YYTYY","YYCCY","TCYYY","CYCCY","CYCYC","YTYYC"];WHO[10]=["YYYYT","YTYYC","YTCCY","YYTCC","YCTYY","TCTYY"];WHO[11]=["YCYYY","TYCYY","CCCTY","CYYCY","YCYCY","YYYYY"];

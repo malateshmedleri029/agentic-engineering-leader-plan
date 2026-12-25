@@ -65,7 +65,7 @@ for message in agent.messages:
             print(message["role"].upper().ljust(11), block["text"][:90].replace("\n", " "))`,""],
 ["Ask it two questions","Type each command, then read the part under what happened. Label each line on paper: loop, tool or state.",R`uv run python scripts/strands_agent.py "Can we quote a 30,000 sq ft warehouse with no sprinklers?"
 uv run python scripts/strands_agent.py "A bakery is half a mile from a river. What should I do?"`,"The first answer quotes G-12, and the second quotes G-21. Each used get_guideline."],
-["Compare it with your own agent","Open src/fde_lab/agent.py from week 2 beside this one. Write three things Strands did for you, and one thing it hides. Then save your work.",R`uv run ruff check --fix . && uv run mypy src
+["Compare it with your own agent","Open src/fde_lab/agent.py from the lessons on the agent loop beside this one. Write three things Strands did for you, and one thing it hides. Then save your work.",R`uv run ruff check --fix . && uv run mypy src
 git add -A && git commit -m "First Strands agent"`,"A short list in your notes."]],
 quiz:["How does the model know when to use get_guideline?",["It reads the function's code","It reads the name, description and inputs","You tell it each time"],1,"The model never sees your code. A clear description is what makes it pick the right tool."]},
 w05d2:{min:55,have:"Node.js 20.12 or newer. Check with node --version. No AWS cost today, apart from a few model calls.",t:[
@@ -74,7 +74,7 @@ agentcore --version`,"A version number, such as 1.8.0."],
 ["Create the project beside fde-lab","Move up one folder first, so that the two projects stay separate.",R`cd ..
 agentcore create --name UnderwritingAgent --template agent-python-strands
 cd UnderwritingAgent
-code .`,"created project 'UnderwritingAgent'. The last command opens it in VS Code."],
+code .`,"created project 'UnderwritingAgent'. The last command opens it in VS Code. Leave it out if you work only in Claude Code."],
 ["Learn what each file is for","Open each file below in your editor. Write one sentence about each in your notes, in your own words.",R`app/agent/main.py             the agent: prompt, tools and entry point
 app/agent/model/load.py       which model it uses
 app/agent/memory/session.py   what it remembers, and how it is recalled
@@ -752,7 +752,7 @@ uv run python -m fde_lab.answer "Compare P-100 and P-200: building limit, flood 
 ["Run both ways on all nine","Record for each: right or wrong, steps and tokens. Claude can write the script and the table.","","A table with nine rows and two methods."],
 ["Write your rule","Complete this sentence: use the agent when..., and the single search when.... Commit your work.",R`git add -A && git commit -m "Compare single search with a research agent"`,"One sentence that a teammate could follow."]],
 quiz:["When is a research agent worth its extra cost?",["Always","When a question needs facts from several places","When questions are short"],1,"One good search answers a simple question. Several linked facts need several looks."]},
-w06d6:{min:120,have:"Everything from weeks 5 and 6.",t:[
+w06d6:{min:120,have:"Everything from the lessons on Strands, AgentCore and search in documents.",t:[
 ["Join it all: email in, referral note out","The note is written by code from checked parts, so nothing can be invented in the final step.",R`# file: src/fde_lab/referral.py
 import sys
 from typing import Any

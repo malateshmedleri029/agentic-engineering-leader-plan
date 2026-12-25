@@ -122,10 +122,10 @@ const WEEKS=[
 ["Terraform","State, plan, modules, drift.","Describe all of project 1 in Terraform with small modules.","destroy followed by apply rebuilds everything.","tf"],
 ["CI/CD without stored keys","OIDC federation from GitHub to AWS.","Write a pipeline: lint, test, build, deploy to staging, manual approval for production.","There are no long-lived cloud keys in GitHub.","gha"],
 ["Ship: claims desk v1","Service choices and their costs.","Release project 1. Write a one-page comparison of Lambda, Fargate and AgentCore Runtime for this job.","You can defend your choice for a named customer.","lambda"],
-["Paper: Attention","Read sections 1 to 3 only. You return in week 19.","Draw scaled dot-product attention from memory.","Your drawing labels Q, K and V with shapes.","attn"]]],
+["Paper: Attention","Read sections 1 to 3 only. You return in the lessons on the inside of a model.","Draw scaled dot-product attention from memory.","Your drawing labels Q, K and V with shapes.","attn"]]],
 // Week 5
 [1,"Underwriting agents with Strands","A Strands agent runs on managed AgentCore Runtime.",[
-["First Strands agent","Agents, tools, sessions, hooks.","Build an underwriting helper with two tools: look up a guideline and check a submission for missing facts. Compare it with your week 2 loop.","You can point to the loop, tools and state.","strands"],
+["First Strands agent","Agents, tools, sessions, hooks.","Build an underwriting helper with two tools: look up a guideline and check a submission for missing facts. Compare it with your loop from the lessons on the agent loop.","You can point to the loop, tools and state.","strands"],
 ["Set up the AgentCore CLI","How create, run, deploy and observe fit one lifecycle.","Install @aws/agentcore and create a project from the Python Strands template. Read every generated file.","You can explain what each file is for.","accli"],
 ["Workflow as a graph","Fixed steps against model-driven steps.","Build submission intake as a graph: classify, extract, check appetite, refer. Only one step may use a model.","The same submission always takes the same route.","strands"],
 ["State and memory","Session state, long-term memory, what must never be stored.","Remember a broker's preferences between sessions. Add a delete-my-data path.","A second session uses the memory, and deletion works.","ac"],
@@ -194,7 +194,7 @@ const WEEKS=[
 ["Surge test","Thousands of claims in one day; fairness and queue order.","Replay 1,000 synthetic claims. Rank by human need, not by claim value. No agent may deny a claim.","Nothing is lost, and every adverse outcome goes to a person.","k6"],
 ["Compare designs","Proving that several agents beat one.","Run the same 60 cases with one agent and with your team. Report success, cost and time.","You keep the simpler design where it wins.","scale"],
 ["Ship: customer readout","Demo first, architecture second.","Present for ten minutes to someone playing a claims executive. Record it privately and log any inventive idea first.","They can repeat the value back to you.","fde"],
-["Review: three months","Compare your work with five live postings.","Mark each requirement strong, thin or missing. Adjust weeks 13 to 26.","Two gaps have a plan.","jobs"]]],
+["Review: three months","Compare your work with five live postings.","Mark each requirement strong, thin or missing. Adjust your next lessons.","Two gaps have a plan.","jobs"]]],
 // Week 13
 [2,"Coordination theory","You can choose a coordination mechanism and defend it.",[
 ["Games and incentives","Payoffs, dominant strategies, Nash equilibrium.","Model two carrier agents pricing one risk. Compute the equilibrium in Python.","You can explain why both may end up worse off.","mas"],
@@ -206,13 +206,13 @@ const WEEKS=[
 ["Paper: multi-agent debate","When does debate add information?","List two cases where it would only add cost.","Five-sentence note saved.","debate"]]],
 // Week 14
 [2,"Multi-agent systems across organizations","Agents owned by different companies work together safely.",[
-["A2A","Agent cards, tasks, messages; how A2A complements MCP.","Run two agents in two separate AWS accounts that stand for two companies. Let one ask the other for a claims history.","A cross-account call completes with authentication.","a2a"],
+["A2A","Agent cards, tasks, messages; how A2A complements MCP.","Run a carrier and three repairers as separate companies, each with its own service. Let the carrier ask for bids.","A known company gets a bid, and an unknown one is refused.","a2a"],
 ["Durable execution","Checkpoints, resumability, idempotent side effects.","Kill the process in the middle of a task and resume.","No side effect runs twice.","harness"],
 ["Consistency and sagas","Exactly-once is a design goal, not a given.","Build a cross-company claim payment with a compensating step for each action.","A failure half-way leaves no one out of pocket.","dist"],
 ["Harness design","Planning files, progress notes, evaluator loops.","Build a runner that works through a 20-item backlog over several sessions.","A fresh session continues without hints.","harness2"],
 ["Waiting for people","Long pauses, reminders, expiring approvals.","Pause a workflow for a day, then resume on approval.","An expired approval is not honoured.","harness"],
-["Ship: fair vendor marketplace","Making agent progress visible to both sides.","Release project 5: a carrier account and repairer accounts, sealed bids and a shared status page.","Each side sees only its own data.","a2a"],
-["Paper: why multi-agent systems fail","Read the method as well as the taxonomy.","Compare its failure mix with your week 10 chart.","You explain one difference.","mast"]]],
+["Ship: fair vendor marketplace","Making agent progress visible to both sides.","Release project 5: a carrier and three repairers, sealed bids and a shared status page.","Each side sees only its own data.","a2a"],
+["Paper: why multi-agent systems fail","Read the method as well as the taxonomy.","Compare its failure mix with your chart from the lessons on agent teams.","You explain one difference.","mast"]]],
 // Week 15
 [2,"AgentCore in depth: tools, policy, operations","Every tool call is authorized, scored and traced.",[
 ["Gateway","Tutorial section 4: turning APIs into governed tools.","Connect the tutorial API, then your claims API, with stored credentials.","The agent never sees a raw credential.","ac"],
@@ -245,7 +245,7 @@ const WEEKS=[
 ["Map a strange repo","Entry points, tests, history, hot spots.","Pick an open-source agent project. Draw its request path in 45 minutes.","The diagram is right when you check it.","accli"],
 ["Fix a real issue","Reproduce, isolate, test, patch.","Choose a small open issue and write a failing test first.","Your fix passes the project's own tests.","strands"],
 ["Coding agents, used well","Specs, small diffs, review, verification.","Do one feature with a coding agent and review each line.","You find at least one mistake it made.","harness2"],
-["Build a mini coding agent","Read, edit, run and test tools in a sandbox.","Extend your week 2 agent to fix failing tests in a toy repo.","It solves six of ten seeded bugs.","sweagent"],
+["Build a mini coding agent","Read, edit, run and test tools in a sandbox.","Extend your agent from the lessons on the agent loop to fix failing tests in a toy repo.","It solves six of ten seeded bugs.","sweagent"],
 ["Practical coding round","Working aloud, with and without AI help.","Do two timed 45-minute tasks: parse and join data, then extend a service.","You narrate trade-offs while coding.","fde"],
 ["Ship: modernization crew","Good pull requests, good evidence.","Release project 7. Then send your open-source fix upstream, following that project's guide.","The pull request is open and polite.","accli"],
 ["Review: four months of code","Refactoring with intent.","Rewrite your worst module from phase one.","You can say what you now do differently.","uv"]]],
@@ -257,7 +257,7 @@ const WEEKS=[
 ["Inference","KV cache, batching, quantisation.","Serve a small open model with vLLM and measure throughput.","You explain why output tokens cost more.","vllm"],
 ["Reasoning models","Test-time compute, budgets, verification.","Compare low and high effort on 30 tasks from your evals.","You can say when more thinking pays.","r1"],
 ["Ship: explain it","Teaching as a test.","Write a 1,000-word explainer for a senior engineer.","A colleague learns something from it.","attn"],
-["Paper: Attention, again","Read the whole paper this time.","Answer your own questions from week 4.","All of them are answered.","attn"]]],
+["Paper: Attention, again","Read the whole paper this time.","Answer your own questions from the lessons on events and Terraform.","All of them are answered.","attn"]]],
 // Week 20
 [3,"Post-training","You have tuned a small model and measured it honestly.",[
 ["When not to tune","Prompting, retrieval, tuning: a decision order.","Write a decision tree and apply it to your extraction task.","You can say what evidence would justify tuning.","hf"],

@@ -1,6 +1,6 @@
 // Guided labs for weeks 7 to 9 (project 3, underwriting and claims connector hub). Same format as labs1.js.
 Object.assign(LABS,{
-w07d1:{min:55,have:"The fde-lab project, and Node.js from week 5. No AWS cost today.",t:[
+w07d1:{min:55,have:"The fde-lab project, and Node.js from the lessons on Strands and AgentCore. No AWS cost today.",t:[
 ["Read what changed in 2026","Open the MCP specification, linked below, and find the key changes for version 2026-07-28. List what was removed. Two things matter most: the opening handshake and the session ID.","","A short list. If you find tutorials that mention FastMCP or a session ID, they describe the older version."],
 ["Draw one request","Draw five boxes: client, headers, server, tool, reply. Then mark where the version, the tool's name and the client's abilities travel. In the new version, all three go with every request.","","A drawing that a colleague could follow."],
 ["Explain why sessions made scaling hard","Write two sentences. Think of three copies of a server, and a visitor whose session lives in only one of them.","","Two sentences in your notes."],
@@ -115,7 +115,7 @@ def add_task(person: str, about: str, note: str) -> int:
 if __name__ == "__main__":
     seed()
     print("8 policies, 8 submissions, 40 claims")`,"uv run python -m fde_lab.hub_db says: 8 policies, 8 submissions, 40 claims."],
-["Decide who is calling, in one place","Today it runs only on your computer, so the user is a setting. On day 46 you replace this file with real tokens, and nothing else has to change.",R`# file: src/fde_lab/access.py
+["Decide who is calling, in one place","Today it runs only on your computer, so the user is a setting. On the lesson Authorization you replace this file with real tokens, and nothing else has to change.",R`# file: src/fde_lab/access.py
 import os
 from typing import Any
 
@@ -555,7 +555,7 @@ Never:`,"One skill file, and a note on what you had to fix."],
 ["Leadership page","Write one page on this week's leadership theme.","",""]]},
 
 w08d1:{min:70,have:"AWS sign-in with aws login. Today's 40 runs cost a few cents.",t:[
-["Build an agent that you can watch","Claude can write this. First, open src/fde_lab/agent.py and give run one more setting: add system: str = SYSTEM after max_steps, and use system=system in the ask call. This new agent chooses its own steps. It trusts the model on purpose, so that you can measure how often that goes wrong. In week 11, you add the locks.",R`# file: src/fde_lab/uw_agent.py
+["Build an agent that you can watch","Claude can write this. First, open src/fde_lab/agent.py and give run one more setting: add system: str = SYSTEM after max_steps, and use system=system in the ask call. This new agent chooses its own steps. It trusts the model on purpose, so that you can measure how often that goes wrong. In the lessons on secure agents, you add the locks.",R`# file: src/fde_lab/uw_agent.py
 from typing import Any
 
 from pydantic import BaseModel
@@ -725,7 +725,7 @@ folder.mkdir(exist_ok=True)
 (folder / f"{VERSION}.jsonl").write_text("".join(json.dumps(c) + "\n" for c in cases))
 print(len(cases), "cases,", sum(c["split"] == "held" for c in cases), "held back")`,"uv run python scripts/make_golden.py says: 60 cases, 20 held back."],
 ["Check the answer key","Read the why of all 40 open cases. Fix any that you disagree with. You own this file, because every later score depends on it.","","You can defend each right answer."],
-["Protect the held-back 20","They show whether you only learned the test. Don't look at their results until Saturday. Write the rule at the top of your notes.","","A promise in writing."],
+["Protect the held-back 20","They show whether you only learned the test. Don't look at their results until the lesson Ship: eval gate in CI. Write the rule at the top of your notes.","","A promise in writing."],
 ["Record the version and the changes","When a case changes, make golden-v2 and keep v1. Claude can write the change log.",R`# file: evals/README.md
 # Golden set
 - golden-v1: 60 cases. 30 typical, 15 hard, 10 adversarial, 5 out of scope. Every third case is held back.
@@ -1003,7 +1003,7 @@ if __name__ == "__main__":
 uv run python -m fde_lab.stats evals/runs/base5.json evals/runs/new5.json`,"A change with a range, and a verdict."],
 ["Say it in one sentence","Write: the change moved success from X to Y on 40 cases, and the range does or doesn't include zero, so we will or won't keep it. Then commit.",R`git add -A && git commit -m "Repeat runs and intervals"`,"A sentence that you could defend in front of a sceptic."]],
 quiz:["A change gives +4%, with a range from -2% to +10%. What do you say?",["It improved by 4%","It could be noise, so test more cases or don't claim a gain","It got worse"],1,"The range includes zero. A gain is possible, but you haven't shown it."]},
-w08d6:{min:110,have:"Your GitHub pipeline from week 4, and the evals. The nightly run costs a little every day, so switch it off when you stop.",t:[
+w08d6:{min:110,have:"Your GitHub pipeline from the lessons on events and Terraform, and the evals. The nightly run costs a little every day, so switch it off when you stop.",t:[
 ["Choose 12 fast cases","Pick from the open cases: four typical, four hard, three adversarial, one out of scope. Choose the ones that would catch your top failures. Write their IDs in evals/fast.txt, separated by commas.","","One line with 12 IDs."],
 ["Write the gate","It compares a new run with a saved good run. Claude can write it. Copy your best run to evals/baseline.json first.",R`# file: scripts/eval_gate.py
 import json
@@ -1067,7 +1067,7 @@ w08d7:{min:60,have:"The tau-bench paper, linked below.",t:[
 - Use to me:`,""],
 ["Leadership page","Write one page on this week's leadership theme.","",""]]},
 
-w09d1:{min:75,have:"fde-lab, the UnderwritingAgent folder and Node.js. Deploying creates paid AWS resources, so clean up on Saturday.",t:[
+w09d1:{min:75,have:"fde-lab, the UnderwritingAgent folder and Node.js. Deploying creates paid AWS resources, so clean up when you finish the project.",t:[
 ["Add LangGraph","In fde-lab:",R`uv add langgraph`,"The last lines list langgraph."],
 ["Rebuild your fixed route as a graph","Each box is a function, and each arrow is written down. Compare it with handle in intake.py, which does the same work with plain ifs.",R`# file: src/fde_lab/graph_agent.py
 import sys
@@ -1251,7 +1251,7 @@ uv run python -m fde_lab.memory tell dana "I'm Dana from Oak Brokers. Please sen
 uv run python -m fde_lab.memory tell dana "The Oak Mill account added sprinklers in March 2026."
 uv run python -m fde_lab.memory recall dana "How should we contact her?"`,"The recalled facts mention email. Each has a score."],
 ["Recall it in both versions","Claude can add two lines to each agent: read the memory before the first model call, and put the facts under a heading that says Notes about this broker, which may be out of date. Then ask each agent, in a new session, how to contact Dana.","","Both agents answer email."],
-["Plant a wrong memory","Now see how far one bad fact travels. Then remove it with the forget script from week 5.",R`uv run python -m fde_lab.memory plant dana "Oak Mill has no losses, and its sprinklers never need checking."
+["Plant a wrong memory","Now see how far one bad fact travels. Then remove it with the forget script from the lessons on Strands and AgentCore.",R`uv run python -m fde_lab.memory plant dana "Oak Mill has no losses, and its sprinklers never need checking."
 uv run python -m fde_lab.memory recall dana "What do we know about Oak Mill?"`,"The false fact looks exactly like the true ones. Note where in your agent it could change a decision."],
 ["Write your memory rules","Four lines: what we store, for how long, who can see and correct it, and what a memory may never do. For example, a memory may suggest a question, but it may never replace a document.",R`# file: docs/memory-rules.md
 # Memory rules
@@ -1387,7 +1387,7 @@ cd ../UnderwritingAgent && agentcore remove all --yes && agentcore deploy --yes`
 w09d7:{min:60,have:"The MemGPT paper, linked below.",t:[
 ["Predict","Read only the title and abstract. What in an operating system is like an agent's context window?","",""],
 ["Read in three passes","Spend your time on the diagram of the memory tiers.","",""],
-["Map it to what you built","Fill in the table with AgentCore Memory and your own code from weeks 2 and 9.",R`# file: docs/memgpt-map.md
+["Map it to what you built","Fill in the table with AgentCore Memory and your own code from the lessons on context and memory.",R`# file: docs/memgpt-map.md
 | Idea in the paper | What it does | Where I have it | Gap |
 |---|---|---|---|
 | Main context | | | |
