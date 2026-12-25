@@ -2579,5 +2579,85 @@ const EXPLAIN={
 "It adds one step to your pipeline. The step stops a release when the slowest 5% take longer than you promised.",
 "A slow version is then found before your customers find it.",
 ""
+],
+"w32d3.0": [
+"This is a page for you to fill in, and not a program. It lists each fact, how old it may be, and what makes you throw it away.",
+"The dangerous mistakes come from facts that nobody thought about.",
+""
+],
+"w32d3.1": [
+"KEEP says which facts may be reused. OwnStore lives in one program, and SharedStore is used by all copies. Cache.read builds the key, looks for a saved value, and asks the source if there is none. run plays one hour of traffic.",
+"You can see what each idea saves, and what a careless cache breaks, before customers do.",
+"No output yet. You run it next."
+],
+"w32d3.2": [
+"The first line adds the library for Valkey and Redis. The second one runs six designs, and prints the times, the part that came from the cache, and the number of old answers.",
+"Speed alone would make the careless design the winner. The last column shows why it isn't.",
+""
+],
+"w32d3.3": [
+"It starts a real cache in Docker, asks four questions from two copies of the program, and removes the cache.",
+"The practice run can't show how fast a real shared cache is. This does.",
+""
+],
+"w32d3.4": [
+"alike compares the words of two questions. personal finds questions about one policy or person. Answers.find reuses an answer only when all rules agree.",
+"Reusing answers saves the whole model call. It also causes the worst mistakes, so the rules are strict.",
+""
+],
+"w32d3.5": [
+"The tests check that policies are never kept, that customers and versions don't mix, that facts expire, and that the system works without the cache.",
+"These four mistakes are hard to see in a demo, and expensive in production.",
+""
+],
+"w32d3.6": [
+"It asks AgentCore Memory ten times for three facts that fit, and ten times for everything. It prints the time and the number of words.",
+"Memory grows every day. What is fast today can be slow in three months.",
+""
+],
+"w32d3.7": [
+"The first command creates a small managed cache on AWS. The second one deletes it.",
+"A shared cache is worth it only when several copies ask the same questions.",
+"The create command answers with the status creating. The delete command answers with deleting."
+],
+"w32d4.0": [
+"This is the release card of one system. It names three people, and it answers four questions about risk. The lines with # are examples.",
+"The code reads this file, so the rules are the same for every team.",
+""
+],
+"w32d4.1": [
+"risk turns the four answers into a level. problems compares the card with the proof that this level needs. next_step says if you may grow, wait or go back.",
+"A checklist in a document is easy to skip. Code in the pipeline isn't.",
+"No output yet. You run it next."
+],
+"w32d4.2": [
+"It reads the card and prints READY or NOT YET, with everything that is missing.",
+"You know what is left to do, without a meeting.",
+""
+],
+"w32d4.3": [
+"The tests remove each proof, one at a time, and expect a no. They also check old, empty and unsigned proof.",
+"If the gate has a hole, every system behind it is at risk.",
+""
+],
+"w32d4.4": [
+"This is a page for you to fill in. It says how to stop the system, how to see if it is healthy, and how to go back.",
+"At night, nobody has time to read the code.",
+""
+],
+"w32d4.5": [
+"The commands turn on backups for a table, build a copy of it from the backup, count the items, and delete the copy.",
+"You learn how long a restore takes before you need one.",
+""
+],
+"w32d4.6": [
+"It shows five situations, and what the rule says in each one.",
+"The rule was written on a calm day, so nobody has to argue during a problem.",
+""
+],
+"w32d4.7": [
+"The first line installs uv in the deploy job. The second one runs the gate. If it says NOT YET, the job stops there.",
+"Now it is impossible to forget a proof.",
+""
 ]
 };

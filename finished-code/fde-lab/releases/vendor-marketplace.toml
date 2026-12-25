@@ -1,0 +1,16 @@
+name = "Fair vendor marketplace"
+owner = "Head of vendor management"      # answers for the result
+builder = ""       # you
+approver = ""      # says yes, and is neither the owner nor the builder
+
+[questions]
+talks_to_customers = false
+changes_cover_price_or_payment = true
+uses_personal_data = true
+acts_without_a_person = true
+
+# Add one block for each proof, when you have it. For example:
+# [proof.stop]
+# file = "docs/stop-test.md"
+# date = 2027-03-01
+# by = "Dana, on-call engineer"

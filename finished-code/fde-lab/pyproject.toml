@@ -20,6 +20,7 @@ dependencies = [
     "pydantic>=2.14.4",
     "pyjwt>=2.15.1",
     "pypdf>=7.4.2",
+    "redis>=8.2.1",
     "reportlab>=5.2.0",
     "strands-agents>=1.71.0",
     "strands-agents-evals>=1.14.0",

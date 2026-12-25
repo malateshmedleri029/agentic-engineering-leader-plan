@@ -6,7 +6,7 @@ https://malateshmedleri029.github.io/agentic-engineering-leader-plan/
 
 A 3-month daily planner for engineering directors who want to lead agentic AI work and still build it. Each day covers one enterprise problem four ways: the problem, the theory, a guided AWS lab and a leadership point.
 
-The 3-month path has 91 lessons. The full course has 219, with nine projects across insurance underwriting and claims, and four weeks on software patents. A separate one-week security track builds guardrails outside the agent.
+The 3-month path has 91 lessons. The full course has 221, with nine projects across insurance underwriting and claims, and four weeks on software patents. A separate one-week security track builds guardrails outside the agent.
 
 ## Files
 
