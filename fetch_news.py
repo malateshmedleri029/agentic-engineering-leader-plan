@@ -1,7 +1,9 @@
 """Reads public feeds once a day and writes news.json. Uses only Python's standard library. Headlines link to the original page."""
 import json
+import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import UTC, datetime, timedelta
@@ -9,10 +11,28 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 # The course's own list of tools and topics. Only news that matches it is kept.
-USED = json.loads((Path(__file__).parent / "newsmap.js").read_text().split("const USED=", 1)[1].rstrip().rstrip(";"))
-NOISE = r"db2|fips|amazon connect|polly|voice|webinar|user group|quick\b|customer stor|graphics|smarter workdays"
+MAP = (Path(__file__).parent / "newsmap.js").read_text()
+USED = json.loads(MAP.split("const USED=", 1)[1].split("\n];", 1)[0] + "]")
+KINDS = json.loads(MAP.split("const KINDS=", 1)[1].split("\n};", 1)[0] + "}")
+# The packages that the labs install, and the lesson that uses each one. GitHub's advisory list tells us about their security holes.
+PACKAGES = {
+    "pip": {"mcp": "w07d2", "strands-agents": "w05d1", "bedrock-agentcore": "w05d5", "bedrock-agentcore-starter-toolkit": "w05d2", "a2a-sdk": "w14d1",
+            "langgraph": "w09d1", "langgraph-checkpoint": "w09d1", "langchain-core": "w09d1", "fastapi": "w01d5", "starlette": "w01d5", "uvicorn": "w01d5",
+            "pydantic": "w01d2", "pyjwt": "w07d4", "cryptography": "w07d4", "pypdf": "w06d1", "pdfplumber": "w06d1", "pillow": "w06d1", "reportlab": "w06d1",
+            "psycopg": "w06d2", "cedarpy": "w31d3", "httpx": "w01d4", "urllib3": "w02d1", "opentelemetry-sdk": "w16d1"},
+    "npm": {"@aws/agentcore": "w05d2", "@anthropic-ai/claude-code": "w18d3", "@modelcontextprotocol/inspector": "w07d2", "next": "w17d4"},
+}
+NOISE = r"hebbia|\bsap\b|zuora|nice one|legacy etl|govcloud|korea|sovereign|\bebs\b|swift|datasette|db2|fips|amazon connect|polly|voice|webinar|user group|quick\b|customer stor|graphics|smarter workdays"
 
 FEEDS = [
+    ("AWS Security Bulletins", "https://aws.amazon.com/security/security-bulletins/rss/feed/"),
+    ("OWASP GenAI Security", "https://genai.owasp.org/feed/"),
+    ("Embrace the Red", "https://embracethered.com/blog/index.xml"),
+    ("Simon Willison on prompt injection", "https://simonwillison.net/tags/prompt-injection.atom"),
+    ("Trail of Bits", "https://blog.trailofbits.com/index.xml"),
+    ("Unit 42", "https://unit42.paloaltonetworks.com/feed/"),
+    ("Google Security blog", "https://security.googleblog.com/feeds/posts/default"),
+    ("Microsoft Security blog", "https://www.microsoft.com/en-us/security/blog/feed/"),
     ("A2A Python SDK", "https://github.com/a2aproject/a2a-python/releases.atom"),
     ("Claude Code", "https://github.com/anthropics/claude-code/releases.atom"),
     ("Cedar", "https://github.com/cedar-policy/cedar/releases.atom"),
@@ -91,9 +111,39 @@ def read(source: str, body: bytes, now: datetime) -> list[dict[str, object]]:
         use = next((row for row in USED if re.search(row[1], about, re.IGNORECASE)), None)
         if use is None or re.search(NOISE, name, re.IGNORECASE):
             continue
+        plain = re.match(r"[\w. -]{2,28} v?\d+\.\d+(\.\d+)?( |$)", name)
+        kind = "New releases" if plain else next((k for k, pattern in KINDS.items() if re.search(pattern, about, re.IGNORECASE)), None)
+        if kind is None:
+            continue
         topics = [topic for topic, pattern in TOPICS.items() if re.search(pattern, about, re.IGNORECASE)]
-        out.append({"date": made.date().isoformat(), "title": name[:160], "url": url, "source": source, "topic": topics or ["MCP" if "MCP" in source else "Vector" if source == "pgvector" else "Agents"]})
+        out.append({"date": made.date().isoformat(), "title": name[:160], "url": url, "source": source, "kind": kind, "topic": topics or ["MCP" if "MCP" in source else "Vector" if source == "pgvector" else "Agents"]})
     return sorted(out, key=lambda i: str(i["date"]), reverse=True)[:PER_PAPER if source.startswith("arXiv") else 1 if "github.com" in str(out and out[0]["url"]) else PER_SOURCE]
+
+
+def advisories(now: datetime) -> list[dict[str, object]]:
+    """Known security holes in the packages that the labs install, with the version that repairs each one."""
+    out: dict[str, dict[str, object]] = {}
+    headers = {"User-Agent": "learning-plan-news", "Accept": "application/vnd.github+json"}
+    if os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    for system, packages in PACKAGES.items():
+        for package, lesson in packages.items():
+            query = urllib.parse.urlencode({"ecosystem": system, "affects": package, "per_page": 5, "sort": "published"})
+            with urllib.request.urlopen(urllib.request.Request(f"https://api.github.com/advisories?{query}", headers=headers), timeout=30) as reply:
+                found = json.loads(reply.read())
+            for a in found:
+                made = when(a["published_at"])
+                if a["severity"] == "low" or a.get("withdrawn_at") or not made or made < now - timedelta(days=90):
+                    continue
+                fixed = [v.get("first_patched_version") for v in a["vulnerabilities"] if v["package"]["name"].lower() == package]
+                fix = ", ".join(sorted({str(f) for f in fixed if f}))
+                command = f"uv add '{package}>={fix.split(', ')[-1]}'" if system == "pip" else f"npm install {package}@latest"
+                out.setdefault(a["ghsa_id"], {
+                    "date": made.date().isoformat(), "title": f"{package}: {a['summary']}"[:160], "url": a["html_url"], "source": "GitHub security advisories",
+                    "summary": f"Severity: {a['severity']}." + (f" Repaired in version {fix}." if fix else " There is no repaired version yet."),
+                    "action": f"If your project has an older version, run {command}, and then run your tests." if fix else "Check if your lab uses the affected part, and watch for a repair.",
+                    "kind": "Attacks", "topic": ["Guardrails"], "lesson": lesson})
+    return sorted(out.values(), key=lambda i: str(i["date"]), reverse=True)[:15]
 
 
 def main() -> None:
@@ -105,6 +155,10 @@ def main() -> None:
                 items += read(source, reply.read(), now)
         except Exception as exc:  # noqa: BLE001 - one broken feed must not stop the others
             broken.append(f"{source}: {type(exc).__name__}")
+    try:
+        items += advisories(now)
+    except Exception as exc:  # noqa: BLE001 - the news feeds still count
+        broken.append(f"advisories: {type(exc).__name__} {exc}")
     print(f"{len(items)} items. Not reached: {', '.join(broken) or 'none'}")
     file = Path(sys.argv[1] if len(sys.argv) > 1 else "news.json")
     if not items:

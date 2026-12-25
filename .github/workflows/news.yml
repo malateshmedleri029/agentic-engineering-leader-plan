@@ -14,6 +14,8 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: python3 fetch_news.py news.json
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Save the news
         run: |
           git config user.name "news-robot"

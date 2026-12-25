@@ -34,3 +34,10 @@ const USED=[
 ["Load testing","\\bk6\\b",["w16d4"],"Run your storm again after an update."],
 ["Patents","patent|inventor",["w27d6","w28d2"],"Record your own decisions in the invention log."]
 ];
+// What kind of news it is. The first match counts. News that fits none of the four is left out.
+const KINDS={
+"Attacks":"\\bcve-|vulnerab|exploit|\\battack|inject|jailbreak|poison|malicious|malware|bypass|\\bescap|\\bleak|exfiltrat|loophole|hijack|backdoor|\\bflaw|\\bbreach|steal|stolen|adversarial|stale authority|\\bskips? .*check|compromis|\\brce\\b|ssrf|squatting",
+"Security":"secur|guardrail|polic(y|ies)|identit|oauth|authori[sz]|permission|sandbox|privacy|oversight|red.?team|kill switch|deletion|sign-in|least.privilege|time-bound|\\biam\\b|cedar|residency",
+"New releases":"\\bv?\\d+\\.\\d+(\\.\\d+)?\\b|releas|now available|now supports?|now gives|introducing|announc|launch|preview|general availability|\\badds?\\b|reaches|\\bis out\\b|\\bare out\\b|arrives?|became|leaves preview",
+"Improvements":"improv|faster|cheaper|cost|reduc|efficien|benchmark|evaluat|\\beval|calibrat|better|optimi|scal(e|ing)|cach|quality|measur|tracing|traces|memory|memories|retriev|vector|multi-?agent|swarm|separate"
+};
