@@ -1,5 +1,9 @@
 # Agentic engineering leader plan
 
+## [Open the live plan](https://malateshmedleri029.github.io/agentic-engineering-leader-plan/)
+
+https://malateshmedleri029.github.io/agentic-engineering-leader-plan/
+
 A 30-week daily planner for engineering directors who want to lead agentic AI work and still build it. Each day covers one enterprise problem four ways: the problem, the theory, a guided AWS lab and a leadership point.
 
 Nine projects across insurance underwriting and claims run over 26 weeks. The last four weeks cover software patents.
@@ -15,7 +19,10 @@ Nine projects across insurance underwriting and claims run over 26 weeks. The la
 - `daily.js`: projects, daily problems and leadership points
 - `labs1.js`: guided labs with code and commands for weeks 1 to 4
 - `labs2.js`: guided labs with code and commands for weeks 5 and 6
-- `guides.js`: step-by-step guides for weeks 7 to 30
+- `labs3.js`: guided labs with code and commands for weeks 7 to 9
+- `labs4.js`: guided labs with code and commands for weeks 10 to 12
+- `guides.js`: step-by-step guides for weeks 13 to 30
+- `overview.js`: for each project, the problem across companies, our goal and how we solve it, with sources
 - `extras.js`: computer set-up, common fixes, weekly pictures and key words
 - `updates.json`: field updates and corrections to single days
 
