@@ -2,8 +2,8 @@
 // Code that starts with "# file: path" is a file to create. Other code is typed in a terminal, from the fde-lab folder.
 const R=(s,...v)=>String.raw(s,...v).replaceAll("@@{","$"+"{"); // write @@{ for a literal ${
 const LABS={
-w01d1:{min:50,have:"The ten steps on the Start here page, done once. No AWS account yet.",t:[
-["Install uv and create the project","Run these in your learn folder from the Start here page. The last line opens the new project in VS Code. Use that window for every lab in weeks 1 to 6.",R`uv init --package fde-lab
+w01d1:{min:50,have:"The ten steps on the Set up page, done once. No AWS account yet.",t:[
+["Install uv and create the project","Run these in your learn folder from the Set up page. The last line opens the new project in VS Code. Use that window for every lab in weeks 1 to 6.",R`uv init --package fde-lab
 cd fde-lab
 uv add --dev ruff mypy pytest
 mkdir -p tests data papers
