@@ -23,25 +23,33 @@ input,textarea{font:16px/1.5 Inter,system-ui,sans-serif;color:var(--ink);backgro
 .head{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between;margin-bottom:24px}.head p{flex:1 1 300px;max-width:48ch}
 nav{display:flex;gap:22px;overflow-x:auto;border-block:1px solid var(--line);margin-bottom:24px}nav a{flex:none;padding:11px 0;color:var(--ink);text-decoration:none;font-weight:500}
 .today{border-top:4px solid var(--ink);padding:20px 0 26px}.today h2{margin:6px 0 18px}
-.pair{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:auto 1fr;gap:0 36px}.lab{grid-column:2;grid-row:1/span 2}.theory p{margin-top:10px}.theory h3,.lab h3{margin-bottom:10px}.theory .f{font:500 15px/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--pale);padding:10px 12px;margin-top:10px;max-width:none;overflow-wrap:anywhere}.theory #uni{font-size:15px;margin-top:14px}
+.pair{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:auto 1fr;gap:0 36px}.theory p{margin-top:10px}.theory h3,.leadbox h3{margin-bottom:10px}.theory .f{font:500 15px/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--pale);padding:10px 12px;margin-top:10px;max-width:none;overflow-wrap:anywhere}.theory #uni{font-size:15px;margin-top:14px}
 .theory details{border:1px solid var(--line);margin-top:12px;padding:0 14px}.theory summary{display:block;font-weight:600;padding:11px 0}.theory details p{margin:0 0 12px}
-.lab{border-left:1px solid var(--line);padding-left:36px}.lab dl{margin:0;display:grid;gap:12px}.lab dt{font-weight:700}.lab dd{margin:2px 0 0}.leadbox{background:var(--pale);padding:16px;margin-top:20px;align-self:start}.leadbox p+p{margin-top:8px}
+.lab{border-top:4px solid var(--slate);margin-top:28px;padding-top:16px}.labhead{display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:space-between;align-items:baseline}.labhead h3{font-size:28px;margin-bottom:6px}.need{margin-top:10px;max-width:80ch}
+.track{height:8px;background:var(--pale);margin-top:16px}.track i{display:block;height:100%;width:0;background:var(--slate)}
+.lab ol{list-style:none;margin:8px 0 0;padding:0}.lab li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 8px;border-bottom:1px solid var(--line);padding:16px 0}.lab li label{margin:0;font-size:18px;padding-top:9px}.lab li.ok label{color:var(--soft)}
+.lab input[type=checkbox]{width:24px;height:24px;min-height:0;margin:10px;accent-color:var(--slate)}.lab li>div{grid-column:2}.lab li p{margin-top:6px;max-width:80ch}.lab .see{border:1px solid var(--line);padding:8px 12px;margin-top:10px;font-size:15px}
+.code{border:1px solid var(--line);margin-top:10px}.code>div{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--pale);padding:4px 6px 4px 12px;font-size:14px;overflow-wrap:anywhere}.code pre{border:0;margin:0;max-height:460px;overflow:auto}.code button{border-color:var(--line);min-height:44px;flex:none}
+.quiz{background:var(--pale);padding:18px;margin-top:22px}.quiz button{display:block;width:100%;text-align:start;margin-top:8px;background:var(--bg);font-weight:500}.quiz button.y{border:2px solid var(--slate)}.quiz button.n{border:2px solid var(--red)}.quiz #qa{margin-top:10px}
+.leadbox{background:var(--pale);padding:16px;align-self:start}.leadbox p+p{margin-top:8px}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 18px}label{font-weight:600;display:block;margin-bottom:6px}
 .prob{background:var(--ink);color:var(--bg);padding:16px 18px;margin-bottom:22px}.prob p{font-size:18px;margin-top:6px;max-width:80ch}.prob p.soft{color:inherit;opacity:.8;font-size:15px}.leadbox .wkl{color:var(--soft);border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
 .patch{border:1px solid var(--red);padding:12px 14px;margin-bottom:16px}.big{font:600 46px/1 "Source Serif 4",Georgia,serif}
 .side{background:var(--pale);padding:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:20px 36px;align-items:center}.side p+p{margin:8px 0 12px}
 .grid{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:12px 4px}
 .wk{display:grid;gap:2px;padding:0;border:0;min-height:0;border-radius:0;font-size:13px;font-weight:500;line-height:1.3}.wk i{display:block;height:9px;background:var(--bg);border:1px solid var(--line)}.wk i.on{background:var(--slate);border-color:var(--slate)}.wk i.cur{background:var(--red);border-color:var(--red)}
-@media(max-width:760px){.pair,.side{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.lab{grid-column:1;grid-row:auto;border-left:0;padding-left:0;border-top:1px solid var(--line);margin-top:22px;padding-top:18px}.side{margin-inline:-16px;padding-inline:16px}.grid{grid-template-columns:repeat(10,minmax(0,1fr))}}
+@media(max-width:760px){.pair,.side{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.side{margin-inline:-16px;padding-inline:16px}.grid{grid-template-columns:repeat(10,minmax(0,1fr))}}
 </style>
 <header class="band top"><div class="tab"></div>
-<div class="head"><h1>Agentic engineering leader plan</h1><p>One problem a day, seen four ways: the problem, the theory, the build and the leadership. Nine AWS projects in underwriting and claims over 26 weeks, then four weeks on patents.</p></div>
+<div class="head"><h1>Agentic engineering leader plan</h1><p>A guided lesson every day: the problem, the theory, a step-by-step lab and a leadership point. Nine AWS projects in underwriting and claims over 26 weeks, then four weeks on patents.</p></div>
 <nav aria-label="Sections"><a href="#goal">Where this leads</a><a href="#projects">Projects</a><a href="#updates">Updates</a><a href="#plan">Full plan</a><a href="#patents">Patents</a><a href="#campus">University match</a><a href="#market">Why these skills</a><a href="#rhythm">Daily rhythm</a><a href="#setup">Cloud setup</a></nav>
 <section class="today" aria-live="polite"><div class="soft" id="when"></div><h2 id="ttl">Loading your session</h2><div class="prob"><h3>The problem</h3><p id="dp"></p><p class="soft" id="pj"></p></div><div id="patch"></div>
 <div class="pair"><div class="theory"><h3 id="th">Theory</h3><div id="theory"></div><p id="uni"></p></div>
-<div class="lab"><h3>Practical</h3><dl><div><dt>Focus</dt><dd id="learn"></dd></div><div><dt>Build</dt><dd id="build"></dd></div><div><dt>Done when</dt><dd id="proofd"></dd></div><div><dt>Tool or source</dt><dd><a id="link" target="_blank" rel="noopener"></a></dd></div></dl>
-</div>
 <div class="leadbox"><h3>Leadership</h3><p id="dl"></p><p class="wkl">This week's theme</p><p><b id="ln"></b></p><p id="li"></p><p id="lx"></p></div></div>
+<div class="lab" id="lab"><div class="labhead"><div><h3>Guided lab</h3><p id="build"></p></div><p class="soft" id="labmeta"></p></div>
+<p class="need" id="need"></p><div class="track"><i id="track"></i></div><p class="soft" id="trackt"></p><ol id="tasks"></ol>
+<p class="need"><b>Finished when:</b> <span id="proofd"></span></p><p class="need"><b>Reference:</b> <a id="link" target="_blank" rel="noopener"></a> <span class="soft" id="learn"></span></p></div>
+<div class="quiz" id="quiz" hidden><h3>Quick check</h3><p id="qq"></p><div id="qo"></div><p id="qa" aria-live="polite"></p></div>
 <div class="acts"><button class="main" id="done" disabled>Mark done</button><button id="prev">Previous</button><button id="nxt">Next</button><button id="gotoday">Today</button></div>
 <label for="note">What I built, what broke, what I would say in an interview</label><textarea id="note" rows="3" disabled></textarea><div class="soft" id="save"></div></section>
 <aside class="side"><div><div class="big" id="count">0 of 210</div><p>sessions done</p><p id="pace"></p><button id="shift" disabled>Restart the schedule from my next session</button></div><div class="grid" id="grid"></div></aside>
@@ -87,7 +95,7 @@ details{border-top:1px solid var(--line)}.phase+details{border-top:0}summary{cur
 <div><div id="bars"></div><p class="soft" style="font-size:14px;margin-top:10px">Percent of 100 postings. The author does not name the companies sampled, so read these as a guide. <a href="https://errolyan.medium.com/the-300k-ai-job-nobody-talks-about-how-to-become-a-forward-deployed-engineer-in-2026-02831c27af12" target="_blank" rel="noopener">Source</a></p></div></div></section>
 
 <style>.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:22px}.steps div{border-top:4px solid var(--slate);padding-top:12px}.steps strong{display:block;font:600 24px/1.2 "Source Serif 4",Georgia,serif;margin-bottom:6px}@media(max-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:440px){.steps{grid-template-columns:minmax(0,1fr)}}</style>
-<section class="band" id="rhythm"><h2>How to use 60 to 90 minutes</h2><div class="steps"><div><strong>5 minutes</strong>Read the problem and the leadership point. Then scan one update.</div><div><strong>20 to 25 minutes</strong>Read the theory note, then part of the matching lecture. Close both and explain the idea aloud.</div><div><strong>35 to 55 minutes</strong>Build without generated code first. Then ask an AI tool to review it.</div><div><strong>5 minutes</strong>Commit, write the note, log any new idea, mark it done.</div></div>
+<section class="band" id="rhythm"><h2>How to use 60 to 90 minutes</h2><div class="steps"><div><strong>5 minutes</strong>Read the problem and the leadership point. Then scan one update.</div><div><strong>20 to 25 minutes</strong>Read the theory note, then part of the matching lecture. Explain the idea aloud before you start the lab.</div><div><strong>35 to 55 minutes</strong>Follow the guided lab. Check off each task only when you see the expected result.</div><div><strong>5 minutes</strong>Commit, write the note, log any new idea, mark it done.</div></div>
 <p style="margin-top:24px">Saturday: answer the exam question before opening the answer, then ship. Sunday: read the paper and write one page on the leadership problem. Allow up to two hours on each.</p><p style="margin-top:12px">Missed a few days? Don't double up. Use the restart button beside the grid, and the calendar moves to your next open session.</p></section>
 
 <style>.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;margin-top:20px}.cols h3{margin-bottom:8px}.cols ul{margin:0;padding-left:20px}.cols li{margin:6px 0;max-width:62ch}pre{overflow-x:auto;background:var(--bg);border:1px solid var(--line);padding:14px;font-size:14px;margin:12px 0 8px}@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}</style>
@@ -106,12 +114,12 @@ cd UnderwritingAgent && agentcore dev</pre><button data-copy="c2">Copy</button><
 <div><h3>The research track, honestly</h3><p>Sundays build paper reading. Weeks 19 to 22 take you through model internals, post-training and one study of your own. That supports applied research and research engineer conversations. Research scientist roles at the large labs usually expect a much longer publication record.</p></div>
 <div><h3>Optional exam</h3><ul><li><a href="https://spectrumailab.com/blog/agentic-ai-certifications-compared" target="_blank" rel="noopener">AWS Generative AI Developer, Professional</a>: $300, 180 minutes. Fits after week 16.</li></ul><p style="margin-top:10px">Your projects matter more than a certificate.</p></div></div></section>
 
-<script src="plan.js"></script><script src="lectures.js"></script><script src="daily.js"></script>
+<script src="plan.js"></script><script src="lectures.js"></script><script src="daily.js"></script><script src="labs1.js"></script><script src="guides.js"></script>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),safe=u=>/^https:\/\//.test(u||"")?u:"";
 const DN=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],p2=n=>String(n).padStart(2,"0");
 const S=WEEKS.flatMap((w,i)=>w[3].map((d,j)=>({id:"w"+p2(i+1)+"d"+(j+1),w:i,d:j,t:d[0],learn:d[1],build:d[2],proof:d[3],l:LINKS[d[4]]}))),ix=Object.fromEntries(S.map((s,i)=>[s.id,i]));
-let start="2026-12-28",done={},notes={},patches={},ups=[],shown=6,cur=0,picked=false,db=null,ready={done:false,notes:false,meta:false},timer,noteId=null;
+let steps={},start="2026-12-28",done={},notes={},patches={},ups=[],shown=6,cur=0,picked=false,db=null,ready={done:false,notes:false,meta:false,steps:false},timer,noteId=null;
 const day=s=>{const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)},iso=d=>d.getFullYear()+"-"+p2(d.getMonth()+1)+"-"+p2(d.getDate());
 const add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n),diff=()=>{const n=new Date();return Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-day(start))/864e5)};
 const nice=d=>d.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"}),long=d=>d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
@@ -123,10 +131,25 @@ function theory(s,p){const L=LECTURES[s.w];$("th").textContent=s.d<5?"Theory":s.
 $("theory").innerHTML=p.theory?fmt(p.theory):s.d<5?fmt(L.n[s.d]):s.d==5?`<p>${esc(L.q[0])}</p><details><summary>Show the worked answer</summary><p>${esc(L.q[1])}</p></details><p>Then review the week: explain each day's idea in two sentences without looking.</p>`:`<p>First pass, ten minutes: title, abstract, figures, conclusion. Write what you expect the paper to show.</p><p>Second pass, thirty minutes: method and main results. Ask what else could explain them.</p><p>Third pass, ten minutes: limits. Write one experiment you would add.</p>`;
 $("uni").innerHTML=`Go deeper: <a href="${esc(L.u[1])}" target="_blank" rel="noopener">${esc(L.u[0])}</a>`;
 $("ln").textContent=L.lead[0];$("li").textContent=L.lead[1];$("lx").textContent=L.lead[2]}
+const sunday=s=>[["Predict",`Read only the title and abstract of ${s.l[0]}. Write what you expect it to show.`,"",""],["Read in three passes","Figures and conclusion first, then the method, then the limits. Stop after 40 minutes.","",""],["Do today's task",s.build,"",""],["Write the leadership page","Answer this week's leadership theme on one page, with a real example. Leave out confidential details.","",""]];
+const guide=(s,p)=>{const L=LABS[s.id];if(p.steps||(p.build&&!L))return{min:0,have:"",t:p.steps?p.steps.map(x=>["",x,"",""]):[["",p.build,"",""]]};if(L)return L;
+if(s.d==6)return{min:60,have:"",t:sunday(s)};return{min:s.d==5?120:55,have:"",t:GUIDES[s.w+1][s.d].map(x=>x.startsWith("$ ")?["Run this","",x.slice(2),""]:["",x,"",""])}};
+let labId="",quizId="";
+function progress(s,n){const k=(steps[s.id]||[]).filter(x=>x<n).length;$("track").style.width=100*k/n+"%";$("trackt").textContent=`${k} of ${n} tasks checked`}
+function lab(s,p){const g=guide(s,p),n=g.t.length,sig=s.id+JSON.stringify(p),on=new Set(steps[s.id]||[]);
+$("labmeta").textContent=g.min?`About ${g.min} minutes`:"";$("need").innerHTML=g.have?`<b>You need:</b> ${esc(g.have)}`:"";
+if(sig!==labId){labId=sig;$("tasks").innerHTML=g.t.map((t,i)=>{const m=/^# file: (\S+)\n([\s\S]*)$/.exec(t[2]),code=m?m[2]:t[2],head=t[0]||t[1];
+return`<li><input type="checkbox" id="t${i}-o" data-i="${i}"><label for="t${i}-o">${i+1}. ${esc(head)}</label><div>${t[0]&&t[1]?`<p>${esc(t[1])}</p>`:""}${code?`<div class="code"><div><span>${m?"Create the file <b>"+esc(m[1])+"</b>":"Copy and adapt"}</span><button data-i="${i}">Copy</button></div><pre><code>${esc(code)}</code></pre></div>`:""}${t[3]?`<p class="see"><b>You should see:</b> ${esc(t[3])}</p>`:""}</div></li>`}).join("")}
+document.querySelectorAll("#tasks input").forEach((e,i)=>{e.checked=on.has(i);e.disabled=!ready.steps;e.closest("li").classList.toggle("ok",on.has(i))});progress(s,n);
+$("quiz").hidden=!g.quiz;if(g.quiz&&quizId!==s.id){quizId=s.id;$("qq").textContent=g.quiz[0];$("qa").textContent="";$("qo").innerHTML=g.quiz[1].map((o,i)=>`<button data-i="${i}">${esc(o)}</button>`).join("")}}
+$("tasks").onchange=e=>{const i=+e.target.dataset.i,s=S[cur],a=new Set(steps[s.id]||[]);e.target.checked?a.add(i):a.delete(i);steps[s.id]=[...a].sort((x,y)=>x-y);e.target.closest("li").classList.toggle("ok",e.target.checked);progress(s,document.querySelectorAll("#tasks li").length);
+if(db){const v={t:steps[s.id]};write(()=>db.doc("steps/"+s.id).set(v))}else{ls("fde-steps",steps);say("Saved in this browser only")}};
+$("tasks").onclick=e=>{const b=e.target.closest("button");if(!b)return;navigator.clipboard.writeText(b.closest(".code").querySelector("code").textContent).then(()=>{b.textContent="Copied";setTimeout(()=>b.textContent="Copy",1500)},()=>b.textContent="Select the text to copy")};
+$("qo").onclick=e=>{const b=e.target.closest("button");if(!b)return;const q=guide(S[cur],patches[S[cur].id]||{}).quiz,ok=+b.dataset.i==q[2];[...$("qo").children].forEach(x=>x.className="");b.className=ok?"y":"n";$("qa").textContent=(ok?"Right. ":"Not quite. Try again. ")+(ok?q[3]:"")};
 function session(){const s=S[cur],p=patches[s.id]||{};
 $("when").textContent=`Week ${s.w+1} of 30, ${WEEKS[s.w][1]}. ${long(add(day(start),cur))}`;
-$("ttl").textContent=p.title||s.t;$("learn").textContent=p.learn||s.learn;$("build").textContent=p.build||s.build;$("proofd").textContent=p.proof||s.proof;
-theory(s,p);const pi=PROJECTS.findIndex(x=>s.w+1<=x[1][1]),D=DAILY[s.w][s.d];$("dp").textContent=p.problem||D[0];$("dl").textContent=p.lead||D[1];$("pj").textContent=(pi<9?"Project "+(pi+1)+": ":"Patent studio: ")+PROJECTS[pi][0]+". "+PROJECTS[pi][2]+".";$("link").textContent=s.l[0];$("link").href=s.l[1];
+$("ttl").textContent=p.title||s.t;$("learn").textContent="Covers: "+(p.learn||s.learn);$("build").textContent=p.build||s.build;$("proofd").textContent=p.proof||s.proof;
+lab(s,p);theory(s,p);const pi=PROJECTS.findIndex(x=>s.w+1<=x[1][1]),D=DAILY[s.w][s.d];$("dp").textContent=p.problem||D[0];$("dl").textContent=p.lead||D[1];$("pj").textContent=(pi<9?"Project "+(pi+1)+": ":"Patent studio: ")+PROJECTS[pi][0]+". "+PROJECTS[pi][2]+".";$("link").textContent=s.l[0];$("link").href=s.l[1];
 $("patch").innerHTML=p.note?`<div class="patch"><b>Updated ${esc(p.date)}.</b> ${esc(p.note)} ${safe(p.url)?`<a href="${esc(p.url)}" target="_blank" rel="noopener">Source</a>`:""}</div>`:"";
 $("done").textContent=done[s.id]?"Done. Undo":"Mark done";$("done").disabled=!ready.done;$("prev").disabled=cur==0;$("nxt").disabled=cur==S.length-1;
 if(noteId!==s.id||document.activeElement!==$("note")){$("note").value=notes[s.id]||"";noteId=s.id}$("note").disabled=!ready.notes}
@@ -161,11 +184,12 @@ $("bars").innerHTML=[["Production systems",87,1],["End-to-end ownership",72],["C
 cur=todayIx();all();route();
 const settle=()=>{if(!picked)cur=todayIx();all()};
 const late=setTimeout(()=>{if(!ready.done)say("Still reaching your saved progress.")},10000);
-const local=()=>{done=ls("fde-done")||{};notes=ls("fde-notes")||{};start=ls("fde-start")||start;ready={done:1,notes:1,meta:1};say("Progress and notes are kept in this browser only.");settle();
+const local=()=>{done=ls("fde-done")||{};notes=ls("fde-notes")||{};start=ls("fde-start")||start;steps=ls("fde-steps")||{};ready={done:1,notes:1,meta:1,steps:1};say("Progress and notes are kept in this browser only.");settle();
 fetch("updates.json",{cache:"no-store"}).then(x=>x.json()).then(v=>{ups=(v.updates||[]).sort((a,b)=>a.date<b.date?1:-1);patches=v.patches||{};updates();all();$("checked").textContent=`Last checked ${v.checked}. ${v.note||""}`}).catch(()=>{$("ups").innerHTML="<p>Updates can't be loaded right now.</p>"})};
 (window.claude?.use?window.claude.use("db"):Promise.resolve(null)).then(d=>{clearTimeout(late);if(!d)return local();db=d;
 const err=()=>say("Saved data can't be reached. Reload to try again."),map=s=>Object.fromEntries(s.docs.map(x=>[x.id,x.data()]));
 db.collection("done").onSnapshot(s=>{done=map(s);if(!s.metadata.fromCache){ready.done=true;if($("save").textContent.startsWith("Still"))say("")}all()},err);
+db.collection("steps").onSnapshot(s=>{steps=Object.fromEntries(s.docs.map(x=>[x.id,x.data().t||[]]));if(!s.metadata.fromCache)ready.steps=true;session()},err);
 db.collection("notes").onSnapshot(s=>{const m=map(s);notes=Object.fromEntries(Object.entries(m).map(([k,v])=>[k,v.text||""]));if(pend)notes[pend.id]=pend.text;if(!s.metadata.fromCache)ready.notes=true;session()},err);
 db.collection("patches").onSnapshot(s=>{patches=map(s);all()},err);
 db.doc("meta/plan").onSnapshot(s=>{const v=s.exists&&s.data().start;if(/^\d{4}-\d\d-\d\d$/.test(v||""))start=v;if(!s.metadata.fromCache)ready.meta=true;settle()},err);
