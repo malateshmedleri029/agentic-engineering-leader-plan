@@ -2,6 +2,24 @@
  "checked": "December 25, 2026",
  "items": [
   {
+   "date": "2026-12-25",
+   "title": "FastAPI 0.168.5",
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.5",
+   "source": "FastAPI",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Claude Code v2.1.358",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+   "source": "Claude Code",
+   "topic": [
+    "Gen AI"
+   ]
+  },
+  {
    "date": "2026-12-24",
    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
@@ -33,27 +51,6 @@
   },
   {
    "date": "2026-12-24",
-   "title": "A4: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
-   "url": "https://arxiv.org/abs/2612.40763v1",
-   "source": "arXiv paper: agents",
-   "topic": [
-    "Agents",
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation",
-   "url": "https://arxiv.org/abs/2612.40242v1",
-   "source": "arXiv paper: RAG",
-   "topic": [
-    "RAG",
-    "Vector",
-    "Memory"
-   ]
-  },
-  {
-   "date": "2026-12-24",
    "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
    "url": "https://arxiv.org/abs/2612.41075v1",
    "source": "arXiv paper: memory",
@@ -77,11 +74,20 @@
    "date": "2026-12-24",
    "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
    "url": "https://arxiv.org/abs/2612.40396v1",
-   "source": "arXiv paper: guardrails",
+   "source": "arXiv paper: prompt injection",
    "topic": [
     "Guardrails",
     "Agents",
     "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+   "source": "AWS What's New",
+   "topic": [
+    "Agents"
    ]
   },
   {
@@ -92,24 +98,6 @@
    "topic": [
     "Agents",
     "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-   "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-   "source": "AWS Machine Learning blog",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-   "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
-   "source": "AWS Machine Learning blog",
-   "topic": [
-    "Agents"
    ]
   },
   {
@@ -141,16 +129,6 @@
   },
   {
    "date": "2026-12-23",
-   "title": "When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments",
-   "url": "https://arxiv.org/abs/2612.38409v1",
-   "source": "arXiv paper: memory",
-   "topic": [
-    "Memory",
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-23",
    "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
    "url": "https://arxiv.org/abs/2612.38522v1",
    "source": "arXiv paper: MCP",
@@ -162,15 +140,6 @@
    "date": "2026-12-22",
    "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
    "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-   "source": "AWS Machine Learning blog",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-   "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
    "source": "AWS Machine Learning blog",
    "topic": [
     "Agents"
@@ -205,15 +174,6 @@
   },
   {
    "date": "2026-12-22",
-   "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
-   "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
-   "source": "AWS Machine Learning blog",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-22",
    "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
    "source": "AWS Machine Learning blog",
@@ -232,29 +192,11 @@
   },
   {
    "date": "2026-12-22",
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "url": "https://openai.com/index/chatgpt-financial-services-updates",
-   "source": "OpenAI",
-   "topic": [
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Bringing real-time security oversight to AI agents",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "source": "Google DeepMind",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "llm-anthropic 0.32",
-   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
    "source": "Simon Willison",
    "topic": [
-    "Gen AI"
+    "Agents"
    ]
   },
   {
@@ -279,20 +221,10 @@
    "date": "2026-12-22",
    "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
    "url": "https://arxiv.org/abs/2612.36512v1",
-   "source": "arXiv paper: guardrails",
+   "source": "arXiv paper: prompt injection",
    "topic": [
     "Guardrails",
     "Agents",
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
-   "url": "https://arxiv.org/abs/2612.36131v1",
-   "source": "arXiv paper: guardrails",
-   "topic": [
-    "Guardrails",
     "Gen AI"
    ]
   },
@@ -304,24 +236,6 @@
    "topic": [
     "Agents",
     "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
-   "source": "AWS What's New",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
-   "source": "AWS What's New",
-   "topic": [
-    "Agents"
    ]
   },
   {
@@ -345,6 +259,34 @@
   },
   {
    "date": "2026-12-21",
+   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+   "source": "AWS Machine Learning blog",
+   "topic": [
+    "Agents",
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+   "source": "AWS Machine Learning blog",
+   "topic": [
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning blog",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-21",
    "title": "MCP Python SDK v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging",
    "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
    "source": "MCP Python SDK",
@@ -354,38 +296,11 @@
   },
   {
    "date": "2026-12-21",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "source": "OpenAI",
-   "topic": [
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-21",
    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "source": "OpenAI",
    "topic": [
     "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "source": "OpenAI",
-   "topic": [
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "source": "Hugging Face",
-   "topic": [
-    "Agents"
    ]
   },
   {
@@ -407,12 +322,12 @@
    ]
   },
   {
-   "date": "2026-12-19",
-   "title": "MCP Python SDK v2.4.0 - New OAuth client, Skills, extensions API, and middleware",
-   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
-   "source": "MCP Python SDK",
+   "date": "2026-12-18",
+   "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+   "source": "AWS What's New",
    "topic": [
-    "MCP"
+    "Agents"
    ]
   },
   {
@@ -427,9 +342,9 @@
   },
   {
    "date": "2026-12-18",
-   "title": "LangGraph 1.3.5",
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5",
-   "source": "LangGraph",
+   "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
+   "source": "AWS What's New",
    "topic": [
     "Agents"
    ]
@@ -444,55 +359,27 @@
    ]
   },
   {
-   "date": "2026-12-18",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "source": "OpenAI",
+   "date": "2026-12-17",
+   "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+   "source": "AWS Security blog",
    "topic": [
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "source": "OpenAI",
-   "topic": [
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "source": "OpenAI",
-   "topic": [
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "source": "Hugging Face",
-   "topic": [
-    "Agents",
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Query exposure and ranking fidelity in policy-controlled vector search",
-   "url": "https://arxiv.org/abs/2612.31581v1",
-   "source": "arXiv paper: vector search",
-   "topic": [
-    "Vector"
+    "Agents"
    ]
   },
   {
    "date": "2026-12-17",
-   "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+   "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+   "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+   "source": "AWS Security blog",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Amazon CloudWatch now supports AWS Config configuration items",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
    "source": "AWS What's New",
    "topic": [
     "Agents"
@@ -500,17 +387,26 @@
   },
   {
    "date": "2026-12-17",
-   "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
+   "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
    "source": "AWS What's New",
    "topic": [
-    "Gen AI"
+    "Agents"
    ]
   },
   {
    "date": "2026-12-17",
-   "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+   "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
+   "source": "AWS What's New",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
    "source": "AWS What's New",
    "topic": [
     "Agents"
@@ -526,102 +422,49 @@
    ]
   },
   {
-   "date": "2026-12-16",
-   "title": "LangGraph 1.3.4",
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
-   "source": "LangGraph",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "source": "Google DeepMind",
-   "topic": [
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "source": "Google DeepMind",
-   "topic": [
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Strands Agents v1.70.0",
-   "url": "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.70.0",
-   "source": "Strands Agents",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "source": "Google DeepMind",
-   "topic": [
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "source": "Google DeepMind",
-   "topic": [
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "date": "2026-12-17",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
    "source": "Hugging Face",
    "topic": [
-    "Gen AI"
+    "Agents"
    ]
   },
   {
-   "date": "2026-12-15",
-   "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
-   "url": "https://arxiv.org/abs/2612.25397v1",
-   "source": "arXiv paper: MCP",
+   "date": "2026-12-16",
+   "title": "Cedar v4.16.0",
+   "url": "https://github.com/cedar-policy/cedar/releases/tag/v4.16.0",
+   "source": "Cedar",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+   "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+   "source": "AWS Security blog",
    "topic": [
     "MCP"
    ]
   },
   {
-   "date": "2026-12-14",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "source": "OpenAI",
+   "date": "2026-12-11",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "source": "Hugging Face",
    "topic": [
     "Agents"
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "Introducing GPT‑6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "source": "OpenAI",
+   "date": "2026-12-10",
+   "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
+   "url": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
+   "source": "AWS Security blog",
    "topic": [
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "source": "Hugging Face",
-   "topic": [
-    "Gen AI"
+    "MCP",
+    "Agents"
    ]
   },
   {
@@ -636,6 +479,15 @@
   },
   {
    "date": "2026-12-08",
+   "title": "A2A Python SDK v1.4.1",
+   "url": "https://github.com/a2aproject/a2a-python/releases/tag/v1.4.1",
+   "source": "A2A Python SDK",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-08",
    "title": "pgvector v1.0.0",
    "url": "https://github.com/pgvector/pgvector/releases/tag/v1.0.0",
    "source": "pgvector",
@@ -644,21 +496,21 @@
    ]
   },
   {
-   "date": "2026-12-08",
-   "title": "Introducing Gemini Helium",
-   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
-   "source": "Google DeepMind",
+   "date": "2026-12-04",
+   "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+   "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+   "source": "AWS Security blog",
    "topic": [
-    "Gen AI"
+    "Agents"
    ]
   },
   {
-   "date": "2026-12-04",
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "url": "https://huggingface.co/blog/qwen4",
-   "source": "Hugging Face",
+   "date": "2026-12-03",
+   "title": "Terraform AWS provider v6.75.0",
+   "url": "https://github.com/hashicorp/terraform-provider-aws/releases/tag/v6.75.0",
+   "source": "Terraform AWS provider",
    "topic": [
-    "Gen AI"
+    "Agents"
    ]
   },
   {
@@ -677,15 +529,6 @@
    "source": "Hugging Face",
    "topic": [
     "Agents"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "source": "Hugging Face",
-   "topic": [
-    "Gen AI"
    ]
   },
   {
