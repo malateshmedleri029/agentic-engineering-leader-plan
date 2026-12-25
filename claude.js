@@ -7,7 +7,7 @@ const TOOLING=[
 ["One Strands agent on AgentCore Runtime, with a fixed route.","Ten synthetic submissions, a test harness and a first decision record to correct.","Choosing which steps may use a model, and where an underwriter decides."],
 ["Search with filters and citations over 15 documents.","Three parsing methods compared, 30 more test questions and a scorecard page.","Judging whether a citation really supports a sentence."],
 ["One secure MCP server with four tools.","Clients in two languages, permission tests and full docs.","The permission model. Say who may see what, and why."],
-["A failure list, 60 cases and calibrated graders.","Variations of each case, grader code and a nightly job.","Reading traces and labelling. This is where judgement grows."],
+["A failure list, 60 cases and calibrated graders.","Variations of each case, grader code and a nightly job.","Reading traces and labeling. This is where judgement grows."],
 ["Two versions of one agent, compared fairly.","The second framework's version, load scripts and a draft of the build-or-buy brief.","The recommendation, and the numbers you'd defend."],
 ["One supervisor team, with typed hand-offs.","The peer version, 30 labelled traces and a chart of failures.","Deciding if you need more than one agent at all."],
 ["Ten attacks tried and three fixed.","Fifty more attack variations against your own system, and regression tests for each.","Accepting the leftover risk. A tool can't own that."],

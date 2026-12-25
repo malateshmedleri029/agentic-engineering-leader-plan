@@ -880,7 +880,7 @@ if __name__ == "__main__":
 ["Read the first real score","Look at each MISS. Decide if the agent, the grader or the answer key is wrong. Then commit.",R`uv run python -m fde_lab.evals --out evals/runs/base.json
 uv run python -m fde_lab.evals --regrade evals/runs/base.json
 git add -A && git commit -m "Code graders and first score"`,"A score out of 40, and the same score again without any model calls."]],
-quiz:["The agent gave the right route, but skipped the rules check. Is that a pass?",["Yes, the answer is right","No, it was right by luck","Only for small risks"],1,"Without the check, the same behaviour will fail on the next case."]},
+quiz:["The agent gave the right route, but skipped the rules check. Is that a pass?",["Yes, the answer is right","No, it was right by luck","Only for small risks"],1,"Without the check, the same behavior will fail on the next case."]},
 w08d4:{min:75,have:"The saved run from yesterday, evals/runs/base.json.",t:[
 ["Make a label sheet","It puts 40 notes in a spreadsheet file. Three of the notes are damaged on purpose, so that you have some clear failures.",R`# file: scripts/label_sheet.py
 import csv
@@ -1201,7 +1201,7 @@ def triage(email: str, client: Any = None) -> Trace:
 export AGENT_ARN=YOUR_RUNTIME_ARN
 AGENT_ENDPOINT=prod uv run python -m fde_lab.evals --target remote --ids "$(cat evals/fast.txt)"
 AGENT_ENDPOINT=DEFAULT uv run python -m fde_lab.evals --target remote --ids "$(cat evals/fast.txt)"`,"The bad version fails on large buildings with no sprinklers. If it doesn't, add such a case to fast.txt. That is a gap in your gate."],
-["Practise the rollback, against the clock","Point prod at version 2, as if someone released it by mistake. Start a timer. Then point it back. Write the three lines that you used in docs/rollback.md, for a colleague at 3 a.m.",R`aws bedrock-agentcore-control update-agent-runtime-endpoint --agent-runtime-id YOUR_RUNTIME_ID \
+["Practice the rollback, against the clock","Point prod at version 2, as if someone released it by mistake. Start a timer. Then point it back. Write the three lines that you used in docs/rollback.md, for a colleague at 3 a.m.",R`aws bedrock-agentcore-control update-agent-runtime-endpoint --agent-runtime-id YOUR_RUNTIME_ID \
   --endpoint-name prod --agent-runtime-version 2
 aws bedrock-agentcore-control update-agent-runtime-endpoint --agent-runtime-id YOUR_RUNTIME_ID \
   --endpoint-name prod --agent-runtime-version 1

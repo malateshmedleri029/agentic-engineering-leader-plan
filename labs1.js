@@ -56,7 +56,7 @@ def test_negative_amount_is_rejected() -> None:
 
 def test_both_date_formats() -> None:
     assert parse_date("12/28/2026") == parse_date("2026-12-28") == date(2026, 12, 28)`,""],
-["Run all three checks","Tests check behaviour, mypy checks types, ruff checks style.",R`uv run pytest -q
+["Run all three checks","Tests check behavior, mypy checks types, ruff checks style.",R`uv run pytest -q
 uv run mypy src
 uv run ruff check .`,"4 passed, no type issues, and all checks passed."],
 ["Save your work","Commit, then prove that a clean copy works.",R`git add -A
@@ -98,7 +98,7 @@ class Claim(BaseModel):
         if value > date.today():
             raise ValueError("loss date is in the future")
         return value`,""],
-["Make 20 test records, five of them broken","Synthetic data lets you practise safely. Never use real customer data here.",R`# file: scripts/make_data.py
+["Make 20 test records, five of them broken","Synthetic data lets you practice safely. Never use real customer data here.",R`# file: scripts/make_data.py
 import json
 from pathlib import Path
 from typing import Any

@@ -11,6 +11,7 @@ Nine projects across insurance underwriting and claims run over 26 weeks. The la
 ## Files
 
 - `index.html`: the page
+- `style.css`, `fonts/`: the design. Fonts are Bricolage Grotesque, Figtree and JetBrains Mono (SIL Open Font License)
 - `app.js`: menu, screens and progress
 - `claude.js`: what you finish, what Claude Code can add and what to keep, for each week
 - `who.js`: the owner of every lab task: you, Claude Code or together

@@ -102,7 +102,7 @@ const WEEKS=[
 ["Structured output","Schema-constrained output against parse-and-retry.","Extract Claim objects from ten synthetic policyholder emails. Measure field accuracy.","You have an accuracy number per field.","converse"],
 ["Tool calling by hand","How a model asks for a tool and how you return the result.","Give the model lookup_policy and estimate_deductible. Execute the calls yourself.","A two-tool question is answered correctly, with the trace printed.","converse"],
 ["Write the loop","Stop conditions, step limits, error feedback, state.","Build agent.py in under 150 lines: loop, tool registry, max steps, tool errors returned to the model.","A failing tool leads to recovery and not a crash.","effective"],
-["Context engineering","Why more context can hurt; compaction, notes, just-in-time retrieval.","Run a 30-turn conversation. Add summarisation at a token threshold and compare answers.","You can show cost before and after.","context"],
+["Context engineering","Why more context can hurt; compaction, notes, just-in-time retrieval.","Run a 30-turn conversation. Add summarization at a token threshold and compare answers.","You can show cost before and after.","context"],
 ["Ship: agent from scratch","Good tool names, descriptions and error text.","Rewrite your tool descriptions and measure the change on 15 questions. Record a two-minute demo.","A small table shows the before and after.","tools"],
 ["Paper: Toolformer","How a model can learn when to call a tool.","Compare it with the tool calling you wrote this week.","Five-sentence note saved.","toolf"]]],
 // Week 3
@@ -146,7 +146,7 @@ const WEEKS=[
 ["Protocol mental model","Tools, resources, prompts, transports; what the July 2026 release made stateless.","Read the key changes and draw one request end to end.","You can explain why session IDs were removed.","mcpspec"],
 ["Write a server","SDK basics, schemas, error design.","Expose get_submission, get_policy, search_claims and create_task from your Postgres database.","It works from two different MCP clients.","mcp"],
 ["Remote and scalable","Streamable HTTP behind a load balancer, explicit state handles.","Deploy to Fargate with three tasks and no sticky sessions.","Any task can serve any request.","mcpblog"],
-["Authorisation","OAuth scopes, issuer checks, acting on behalf of a user.","Add read and write scopes. Refuse write tools to a read token.","A test proves that the refusal happens in the server.","oauth"],
+["Authorization","OAuth scopes, issuer checks, acting on behalf of a user.","Add read and write scopes. Refuse write tools to a read token.","A test proves that the refusal happens in the server.","oauth"],
 ["Tool design under pressure","Fewer, better tools; pagination; token-aware results.","Cut ten overlapping tools to four and compare task success.","You show success and token use for both.","tools"],
 ["Ship: underwriting and claims MCP server","Documenting a server for another team.","Publish the repo with setup, scopes, threat notes and a demo.","Someone else connects without asking you anything.","mcp"],
 ["Paper: Voyager","Skill libraries as a form of memory.","Relate it to reusable agent skills in today's tools.","Five-sentence note saved.","voyager"]]],
@@ -183,7 +183,7 @@ const WEEKS=[
 ["Prompt injection","Direct and indirect injection; why filters alone fail.","Hide instructions in a PDF, an email and a tool result. Attack your own agent.","Ten attacks are recorded with results.","inject"],
 ["Agent identity","Agent and user identity, delegated access, short-lived tokens.","Give each agent its own role, and pass user identity to every tool through AgentCore Identity.","The agent cannot read a table outside its job.","acdev"],
 ["Human approval","What needs approval, and approval fatigue.","Add approve, edit and reject for payments and outbound email.","The approver sees the exact action and its data.","owasp"],
-["Privacy and audit","PII minimisation, retention, audit trails.","Redact PII before logging. Write an audit record for each action.","You can answer: who approved this, and on what evidence?","owasp"],
+["Privacy and audit","PII minimization, retention, audit trails.","Redact PII before logging. Write an audit record for each action.","You can answer: who approved this, and on what evidence?","owasp"],
 ["Ship: red-team report","Reporting a risk without drama.","Fix the top three findings, re-test, and publish a two-page report on your own system.","Attack success is shown before and after.","owasp"],
 ["Paper: A2A security analysis","New protocols bring new attack surface.","Check which findings would apply to your MCP server.","One hardening issue is opened and closed.","a2abreak"]]],
 // Week 12
@@ -205,7 +205,7 @@ const WEEKS=[
 ["Ship: allocation simulator","Simulation as evidence.","Package the vendor market with charts for cost, fairness and speed.","Changing one rule visibly changes the outcome.","mas"],
 ["Paper: multi-agent debate","When does debate add information?","List two cases where it would only add cost.","Five-sentence note saved.","debate"]]],
 // Week 14
-[2,"Multi-agent systems across organisations","Agents owned by different companies work together safely.",[
+[2,"Multi-agent systems across organizations","Agents owned by different companies work together safely.",[
 ["A2A","Agent cards, tasks, messages; how A2A complements MCP.","Run two agents in two separate AWS accounts that stand for two companies. Let one ask the other for a claims history.","A cross-account call completes with authentication.","a2a"],
 ["Durable execution","Checkpoints, resumability, idempotent side effects.","Kill the process in the middle of a task and resume.","No side effect runs twice.","harness"],
 ["Consistency and sagas","Exactly-once is a design goal, not a given.","Build a cross-company claim payment with a compensating step for each action.","A failure half-way leaves no one out of pocket.","dist"],
@@ -214,7 +214,7 @@ const WEEKS=[
 ["Ship: fair vendor marketplace","Making agent progress visible to both sides.","Release project 5: a carrier account and repairer accounts, sealed bids and a shared status page.","Each side sees only its own data.","a2a"],
 ["Paper: why multi-agent systems fail","Read the method as well as the taxonomy.","Compare its failure mix with your week 10 chart.","You explain one difference.","mast"]]],
 // Week 15
-[2,"AgentCore in depth: tools, policy, operations","Every tool call is authorised, scored and traced.",[
+[2,"AgentCore in depth: tools, policy, operations","Every tool call is authorized, scored and traced.",[
 ["Gateway","Tutorial section 4: turning APIs into governed tools.","Connect the tutorial API, then your claims API, with stored credentials.","The agent never sees a raw credential.","ac"],
 ["Policy","Tutorial section 5: Cedar rules evaluated outside the agent.","Allow claim payments only under a limit. Try to talk the agent past it.","The gateway denies the call, whatever the prompt says.","ac"],
 ["Online evaluation","Tutorial section 6: judges, sampling, on-demand runs.","Add a custom evaluator and score live sessions.","A bad session shows up without you looking for it.","ac"],
@@ -251,7 +251,7 @@ const WEEKS=[
 ["Review: four months of code","Refactoring with intent.","Rewrite your worst module from phase one.","You can say what you now do differently.","uv"]]],
 // Week 19
 [3,"Inside the model","You can build and explain a small transformer.",[
-["Backpropagation","Gradients, loss, optimisers.","Build a tiny autograd engine following Karpathy's first lecture.","Your gradients match PyTorch.","karpathy"],
+["Backpropagation","Gradients, loss, optimizers.","Build a tiny autograd engine following Karpathy's first lecture.","Your gradients match PyTorch.","karpathy"],
 ["Attention in code","Queries, keys, values, masking, heads.","Implement multi-head attention from an empty file.","Shapes are commented on each line.","attn"],
 ["Train a small GPT","Tokenising, batches, loss curves.","Train a character model on public-domain text.","Loss falls, and the samples look like words.","karpathy"],
 ["Inference","KV cache, batching, quantisation.","Serve a small open model with vLLM and measure throughput.","You explain why output tokens cost more.","vllm"],
@@ -261,7 +261,7 @@ const WEEKS=[
 // Week 20
 [3,"Post-training","You have tuned a small model and measured it honestly.",[
 ["When not to tune","Prompting, retrieval, tuning: a decision order.","Write a decision tree and apply it to your extraction task.","You can say what evidence would justify tuning.","hf"],
-["Data for tuning","Quality, licences, synthetic data, leakage.","Build 500 training pairs and check for overlap with your evals.","The overlap is zero.","hf"],
+["Data for tuning","Quality, licenses, synthetic data, leakage.","Build 500 training pairs and check for overlap with your evals.","The overlap is zero.","hf"],
 ["LoRA","Low-rank adapters, rank, learning rate.","Tune a small open model on a rented or free GPU. Set a spending cap first.","It beats its base model on held-out data, or you explain why not.","peft"],
 ["Preference tuning","Pairs, DPO, reward hacking.","Run a small DPO experiment on answer style.","You check that accuracy did not drop.","trl"],
 ["Reinforcement learning with verifiers","Rewards you can check in code; environments.","Design a reward for one of your tool tasks, then try to cheat it.","You find and close one loophole.","trl"],
@@ -338,7 +338,7 @@ const WEEKS=[
 ["Element chart","Novelty is tested element by element.","Chart your idea's elements against the five closest references.","You can point to the missing element.","mpep"],
 ["Obviousness","Combining references with a reason.","Argue against yourself: combine two references to reach your idea.","You find a reason it fails, or drop the idea.","mpep"],
 ["Ship: go or no-go memo","Killing ideas cheaply.","Choose one idea to pursue. Write one page on why.","The other two have a recorded decision.","search"],
-["Read: a rejected application","Learning from the examiner's view.","Find a public file history and read one rejection and its reply.","You can summarise both sides fairly.","mpep"]]],
+["Read: a rejected application","Learning from the examiner's view.","Find a public file history and read one rejection and its reply.","You can summarize both sides fairly.","mpep"]]],
 // Week 29
 [5,"Claims and evidence","You have a claim set worth a lawyer's time.",[
 ["Anatomy of a claim","Preamble, transition, elements, dependencies.","Write one broad method claim for your idea in one sentence.","Every element is necessary.","mpep"],
@@ -347,7 +347,7 @@ const WEEKS=[
 ["Ablation as evidence","Showing that the claimed step matters.","Remove the key element and re-run your benchmark.","The gain disappears, or you rewrite the claim.","evals"],
 ["Design-arounds","Thinking like a competitor.","Spend an hour avoiding your own claim.","You add one claim or variation to close the gap.","gpat"],
 ["Ship: claim set and chart","Consistency of terms.","Finish claims, definitions and an element chart.","Each term is defined once and used the same way.","mpep"],
-["Read: a key software case","Alice Corp. v. CLS Bank, 2014.","Summarise the two-step test in five sentences.","You can apply it to your own claim.","mpep"]]],
+["Read: a key software case","Alice Corp. v. CLS Bank, 2014.","Summarize the two-step test in five sentences.","You can apply it to your own claim.","mpep"]]],
 // Week 30
 [5,"Draft, review and decide","A complete provisional draft is ready for a patent attorney.",[
 ["Write the description","Enough detail for a skilled person to build it.","Draft problem, summary and detailed description with at least three variations.","Each claim element is described.","prov"],
