@@ -89,3 +89,4 @@ thead{display:none}tr{display:grid;padding:14px 0;border-bottom:1px solid var(--
 @media(max-width:1119px){.hn .shell{overflow:hidden}.hn #news{display:grid;gap:8px}}
 @media(max-width:1119px) and (min-width:861px){.hn .shell{grid-template-rows:minmax(0,1fr);height:calc(100vh - 148px)}.hn #news{display:none}}
 @media(max-width:860px){.hn main{padding-bottom:30px;min-height:0}.hn #news{padding:8px 8px 100px}.hn #news .grow{max-height:none}.xp>div{grid-template-columns:minmax(0,1fr)}.tl.n3{grid-template-columns:minmax(0,1fr);row-gap:26px}.bn{display:none}}
+.trk .th{width:84px;height:62px;border-radius:8px}@media(max-width:860px){.trk a{gap:12px}.trk .th{width:60px;height:46px}.trk .no{width:22px}}
