@@ -1,0 +1,18 @@
+// Cover art. One palette and one motif for each project; v varies it a little for each day.
+const PAL=[["#2f4bff","#a9bcff","#ff8a5c"],["#0b7f79","#9fe8dc","#ffd166"],["#7b3ff2","#d3bdff","#5ff0c8"],["#0f4c81","#8fd0ff","#ffb347"],["#b8371a","#ffc2a8","#ffe08a"],["#1d6b3a","#a8ecba","#f7f28b"],["#8f2d6b","#ffb8df","#7fd6ff"],["#3a3f9e","#c0c6ff","#ff9ec4"],["#a35200","#ffd9a0","#8ce3ff"],["#4a5568","#d5dce6","#ffcf5c"]];
+const blend=(x,y,t)=>"#"+[1,3,5].map(i=>Math.round(parseInt(x.slice(i,i+2),16)*(1-t)+parseInt(y.slice(i,i+2),16)*t).toString(16).padStart(2,"0")).join("");
+const art=(k,v=null)=>{let[a,b,c]=PAL[k];const d=v!==null;v=v||0;if(d){const q=v%7;a=[a,blend(a,"#0b0c10",.5),blend(a,PAL[(k+3)%9][0],.55),blend(a,"#0b0c10",.25),blend(a,PAL[(k+7)%9][0],.6),blend(a,"#0b0c10",.62),blend(a,PAL[(k+5)%9][0],.35)][q];if(q%3==2)[b,c]=[c,b]}
+const mv=d?`transform="translate(205 100) rotate(${k==4||k==8||k==5?0:(v*37)%50-25}) scale(${(1+(v*5%7)/8).toFixed(2)}) translate(${-205+(v*11%7)*7-14} ${-100+(v*3%5)*5-8})"`:"";
+const r=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join(""),t=v*13%40-20;
+const M=[
+()=>r(5,i=>`<rect x="${120+i*18}" y="${38+i*10}" width="110" height="140" rx="10" fill="${i==4?c:b}" opacity="${i==4?1:.25+i*.17}" transform="rotate(${-18+i*9+t/4} 180 100)"/>`),
+()=>r(5,i=>`<circle cx="${205+t/2}" cy="92" r="${100-i*20}" fill="none" stroke="${i==4?c:b}" stroke-width="${i==4?18:7}" opacity="${i==4?1:.35+i*.16}"/>`)+`<path d="M${262+t/2} 152l52 48" stroke="${c}" stroke-width="16" stroke-linecap="round"/>`,
+()=>{const n=r(7,i=>{const q=(i*51.4+v*17)*Math.PI/180,x=205+92*Math.cos(q),y=100+72*Math.sin(q);return`<path d="M205 100L${x} ${y}" stroke="${b}" stroke-width="4" opacity=".6"/><circle cx="${x}" cy="${y}" r="${i%3?13:19}" fill="${i%3?b:c}"/>`});return n+`<circle cx="205" cy="100" r="30" fill="${b}"/>`},
+()=>r(6,i=>`<circle cx="205" cy="100" r="${18+i*19}" fill="none" stroke="${i==1?c:b}" stroke-width="10" stroke-linecap="round" stroke-dasharray="${(18+i*19)*3.6} ${(18+i*19)*2.7}" transform="rotate(${i*52+v*21} 205 100)" opacity="${1-i*.12}"/>`),
+()=>r(7,i=>{const h=40+(i*47+v*31)%110;return`<rect x="${96+i*31}" y="${200-h}" width="21" height="${h}" rx="6" fill="${i==(v+3)%7?c:b}" opacity="${i==(v+3)%7?1:.7}"/>`})+`<circle cx="${190+t}" cy="42" r="20" fill="${c}"/>`,
+()=>r(4,i=>`<circle cx="205" cy="190" r="${45+i*42}" fill="none" stroke="${b}" stroke-width="5" opacity="${.9-i*.17}"/>`)+`<path d="M205 190L${120+v*9%60} 30A180 180 0 0 1 ${190+v*9%60} 12Z" fill="${c}" opacity=".85"/>`+r(4,i=>`<circle cx="${120+(i*61+v*23)%180}" cy="${50+(i*37)%90}" r="7" fill="${b}"/>`),
+()=>r(24,i=>{const x=i%6,y=i>>2&3,s=(i*7+v*5)%9;return`<rect x="${102+x*35}" y="${20+(i/6|0)*42}" width="30" height="${s==0?30:36}" rx="${s<3?15:4}" fill="${s==1?c:b}" opacity="${s==1?1:.35+s*.07}"/>`}),
+()=>r(5,i=>`<path d="M80 ${50+i*28}${r(5,j=>`q 26 ${(j%2?1:-1)*(16+((i*7+v*5)%5)*7)} 52 0`)}" fill="none" stroke="${i==2?c:b}" stroke-width="${i==2?11:6}" stroke-linecap="round" opacity="${i==2?1:.6}"/>`),
+()=>r(4,i=>`<path d="M${98+i*56} ${128-(i*3+v)%4*12}l25-30 25 30v72h-50z" fill="${i==(v+1)%4?c:b}" opacity="${i==(v+1)%4?1:.75}"/>`)+r(2,i=>`<path d="M60 ${168+i*18}q 35 -18 70 0t70 0 70 0 70 0v60H60z" fill="${a}" stroke="${b}" stroke-width="5"/>`),
+()=>r(5,i=>`<rect x="${110+i*17}" y="${14+i*17}" width="${190-i*34}" height="${172-i*34}" rx="${22-i*3}" fill="${i==4?c:"none"}" stroke="${i==4?c:b}" stroke-width="6" opacity="${.4+i*.15}" transform="rotate(${t/3} 205 100)"/>`)];
+return`<svg class="art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="200" fill="${a}"/><g ${mv}>${M[k]()}</g></svg>`};
