@@ -10,7 +10,7 @@ from pathlib import Path
 
 # The course's own list of tools and topics. Only news that matches it is kept.
 USED = json.loads((Path(__file__).parent / "newsmap.js").read_text().split("const USED=", 1)[1].rstrip().rstrip(";"))
-NOISE = r"amazon connect|polly|voice|webinar|user group|quick\b|customer stor|graphics|smarter workdays"
+NOISE = r"db2|fips|amazon connect|polly|voice|webinar|user group|quick\b|customer stor|graphics|smarter workdays"
 
 FEEDS = [
     ("A2A Python SDK", "https://github.com/a2aproject/a2a-python/releases.atom"),

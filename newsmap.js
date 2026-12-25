@@ -28,7 +28,7 @@ const USED=[
 ["Claude Code","claude code|coding agents?",["w18d3"],"Try it on one small task, and read every changed line."],
 ["Tool use and structured output","tool.?(use|call)|function calling|structured output|text-to-sql",["w02d3","w02d2"],"Check that your code, and not the model, still makes the decision."],
 ["Models","(bedrock|\\baws\\b).*(claude|nova|gpt|llama|mistral|qwen|kimi)|(claude|nova|gpt|llama|mistral|qwen|kimi).*(bedrock|\\baws\\b)|claude.{0,12}(opus|sonnet|haiku|fable)|amazon nova|released (gpt|ergo)",["w04d2","w02d1"],"Run your emails on it, and compare score, time and price before you switch."],
-["AWS building blocks","\\blambda\\b|fargate|amazon ecs|dynamodb|eventbridge|secrets manager|amazon athena|\\biam\\b|cloudwatch",["w04d3","w03d3"],"Check if a command in the lab changed."],
+["AWS building blocks","\\blambda\\b|fargate|amazon ecs|dynamodb|eventbridge|secrets manager|amazon athena",["w04d3","w03d3"],"Check if a command in the lab changed."],
 ["Terraform","terraform",["w04d4"],"Read the plan twice after an update."],
 ["FastAPI and Pydantic","fastapi|pydantic",["w01d5","w01d2"],"Update in a branch, and run your tests before you keep it."],
 ["Load testing","\\bk6\\b",["w16d4"],"Run your storm again after an update."],
