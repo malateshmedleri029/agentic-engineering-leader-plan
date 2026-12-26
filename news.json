@@ -1,5 +1,5 @@
 {
- "checked": "December 25, 2026",
+ "checked": "December 26, 2026",
  "items": [
   {
    "date": "2026-12-25",
@@ -546,16 +546,6 @@
    "date": "2026-11-28",
    "title": "Evaluating agents entirely on the Hub",
    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-   "source": "Hugging Face",
-   "kind": "Improvements",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-   "url": "https://huggingface.co/blog/training-swarms",
    "source": "Hugging Face",
    "kind": "Improvements",
    "topic": [
