@@ -1,10 +1,10 @@
 {
- "checked": "December 26, 2026",
+ "checked": "December 27, 2026",
  "items": [
   {
-   "date": "2026-12-25",
-   "title": "FastAPI 0.168.5",
-   "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.5",
+   "date": "2026-12-27",
+   "title": "FastAPI 0.169.0",
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.169.0",
    "source": "FastAPI",
    "kind": "New releases",
    "topic": [
