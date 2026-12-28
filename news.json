@@ -1,11 +1,32 @@
 {
- "checked": "December 27, 2026",
+ "checked": "December 28, 2026",
  "items": [
   {
-   "date": "2026-12-27",
-   "title": "FastAPI 0.169.0",
-   "url": "https://github.com/fastapi/fastapi/releases/tag/0.169.0",
+   "date": "2026-12-28",
+   "title": "FastAPI 0.170.1",
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.1",
    "source": "FastAPI",
+   "kind": "New releases",
+   "topic": [
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning blog",
+   "kind": "Security",
+   "topic": [
+    "MCP",
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "source": "AWS Machine Learning blog",
    "kind": "New releases",
    "topic": [
     "Agents"
@@ -528,26 +549,6 @@
    "url": "https://github.com/hashicorp/terraform-provider-aws/releases/tag/v6.75.0",
    "source": "Terraform AWS provider",
    "kind": "New releases",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-   "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-   "source": "Unit 42",
-   "kind": "Attacks",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Evaluating agents entirely on the Hub",
-   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-   "source": "Hugging Face",
-   "kind": "Improvements",
    "topic": [
     "Agents"
    ]
