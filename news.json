@@ -1,10 +1,10 @@
 {
- "checked": "December 28, 2026",
+ "checked": "December 29, 2026",
  "items": [
   {
-   "date": "2026-12-28",
-   "title": "FastAPI 0.170.1",
-   "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.1",
+   "date": "2026-12-29",
+   "title": "FastAPI 0.170.3",
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.3",
    "source": "FastAPI",
    "kind": "New releases",
    "topic": [
@@ -33,6 +33,91 @@
    ]
   },
   {
+   "date": "2026-12-28",
+   "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+   "url": "https://arxiv.org/abs/2612.44534v1",
+   "source": "arXiv paper: agents",
+   "kind": "Improvements",
+   "topic": [
+    "Agents",
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
+   "url": "https://arxiv.org/abs/2612.45072v1",
+   "source": "arXiv paper: memory",
+   "kind": "Attacks",
+   "topic": [
+    "Memory",
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "title": "SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory",
+   "url": "https://arxiv.org/abs/2612.44151v1",
+   "source": "arXiv paper: memory",
+   "kind": "Improvements",
+   "topic": [
+    "Memory",
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies",
+   "url": "https://arxiv.org/abs/2612.44514v1",
+   "source": "arXiv paper: prompt injection",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Executable MCQ: Mining and Evaluating Computational Questions for LLM Agents",
+   "url": "https://arxiv.org/abs/2612.44029v1",
+   "source": "arXiv paper: agents",
+   "kind": "Improvements",
+   "topic": [
+    "Agents",
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Venice: Universal Spectral Rate-Distortion Quantization Framework for Vector Search",
+   "url": "https://arxiv.org/abs/2612.43859v1",
+   "source": "arXiv paper: vector search",
+   "kind": "Improvements",
+   "topic": [
+    "Vector"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Kamome: Breaking the Memory Wall in Provably Exact Batched Vector Search",
+   "url": "https://arxiv.org/abs/2612.43440v1",
+   "source": "arXiv paper: vector search",
+   "kind": "Improvements",
+   "topic": [
+    "Vector",
+    "Memory"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "title": "CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees",
+   "url": "https://arxiv.org/abs/2612.43636v1",
+   "source": "arXiv paper: prompt injection",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
+   ]
+  },
+  {
    "date": "2026-12-24",
    "title": "Claude Code v2.1.358",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
@@ -51,63 +136,6 @@
    "topic": [
     "Guardrails",
     "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-   "url": "https://arxiv.org/abs/2612.41397v1",
-   "source": "arXiv paper: agents",
-   "kind": "Attacks",
-   "topic": [
-    "Agents",
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
-   "url": "https://arxiv.org/abs/2612.41276v1",
-   "source": "arXiv paper: agents",
-   "kind": "Security",
-   "topic": [
-    "Agents",
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
-   "url": "https://arxiv.org/abs/2612.41075v1",
-   "source": "arXiv paper: memory",
-   "kind": "Security",
-   "topic": [
-    "Memory",
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
-   "url": "https://arxiv.org/abs/2612.40465v1",
-   "source": "arXiv paper: memory",
-   "kind": "Security",
-   "topic": [
-    "Memory",
-    "Agents",
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
-   "url": "https://arxiv.org/abs/2612.40396v1",
-   "source": "arXiv paper: prompt injection",
-   "kind": "Attacks",
-   "topic": [
-    "Guardrails",
-    "Agents",
-    "Gen AI"
    ]
   },
   {
@@ -203,34 +231,12 @@
   },
   {
    "date": "2026-12-22",
-   "title": "Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors",
-   "url": "https://arxiv.org/abs/2612.37646v1",
-   "source": "arXiv paper: vector search",
-   "kind": "Improvements",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind",
+   "kind": "Security",
    "topic": [
-    "Vector"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "HIG: A Balanced Hierarchical IVF Index for Efficient Range-Filtered Vector Search",
-   "url": "https://arxiv.org/abs/2612.37231v1",
-   "source": "arXiv paper: vector search",
-   "kind": "Improvements",
-   "topic": [
-    "Vector"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
-   "url": "https://arxiv.org/abs/2612.36512v1",
-   "source": "arXiv paper: prompt injection",
-   "kind": "Attacks",
-   "topic": [
-    "Guardrails",
-    "Agents",
-    "Gen AI"
+    "Agents"
    ]
   },
   {
