@@ -1,14 +1,92 @@
 {
- "checked": "December 29, 2026",
+ "checked": "December 30, 2026",
  "items": [
   {
-   "date": "2026-12-29",
-   "title": "FastAPI 0.170.3",
-   "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.3",
+   "date": "2026-12-30",
+   "title": "FastAPI 0.170.8",
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.8",
    "source": "FastAPI",
    "kind": "New releases",
    "topic": [
     "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
+   "url": "https://arxiv.org/abs/2612.46553v1",
+   "source": "arXiv paper: agents",
+   "kind": "Improvements",
+   "topic": [
+    "Memory",
+    "Agents",
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+   "url": "https://arxiv.org/abs/2612.46406v1",
+   "source": "arXiv paper: agents",
+   "kind": "Improvements",
+   "topic": [
+    "Agents",
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "title": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
+   "url": "https://arxiv.org/abs/2612.46021v1",
+   "source": "arXiv paper: RAG",
+   "kind": "Security",
+   "topic": [
+    "RAG",
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+   "url": "https://arxiv.org/abs/2612.47006v1",
+   "source": "arXiv paper: memory",
+   "kind": "Improvements",
+   "topic": [
+    "Memory",
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+   "url": "https://arxiv.org/abs/2612.46914v1",
+   "source": "arXiv paper: memory",
+   "kind": "Improvements",
+   "topic": [
+    "Memory",
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+   "url": "https://arxiv.org/abs/2612.46389v1",
+   "source": "arXiv paper: prompt injection",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails",
+    "Agents",
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "title": "CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection",
+   "url": "https://arxiv.org/abs/2612.46006v1",
+   "source": "arXiv paper: prompt injection",
+   "kind": "Attacks",
+   "topic": [
+    "Guardrails"
    ]
   },
   {
@@ -34,56 +112,12 @@
   },
   {
    "date": "2026-12-28",
-   "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
-   "url": "https://arxiv.org/abs/2612.44534v1",
-   "source": "arXiv paper: agents",
-   "kind": "Improvements",
+   "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+   "url": "https://arxiv.org/abs/2612.45556v1",
+   "source": "arXiv paper: RAG",
+   "kind": "New releases",
    "topic": [
-    "Agents",
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
-   "url": "https://arxiv.org/abs/2612.45072v1",
-   "source": "arXiv paper: memory",
-   "kind": "Attacks",
-   "topic": [
-    "Memory",
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "title": "SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory",
-   "url": "https://arxiv.org/abs/2612.44151v1",
-   "source": "arXiv paper: memory",
-   "kind": "Improvements",
-   "topic": [
-    "Memory",
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies",
-   "url": "https://arxiv.org/abs/2612.44514v1",
-   "source": "arXiv paper: prompt injection",
-   "kind": "Attacks",
-   "topic": [
-    "Guardrails"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Executable MCQ: Mining and Evaluating Computational Questions for LLM Agents",
-   "url": "https://arxiv.org/abs/2612.44029v1",
-   "source": "arXiv paper: agents",
-   "kind": "Improvements",
-   "topic": [
-    "Agents",
-    "Gen AI"
+    "RAG"
    ]
   },
   {
@@ -105,16 +139,6 @@
    "topic": [
     "Vector",
     "Memory"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "title": "CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees",
-   "url": "https://arxiv.org/abs/2612.43636v1",
-   "source": "arXiv paper: prompt injection",
-   "kind": "Attacks",
-   "topic": [
-    "Guardrails"
    ]
   },
   {
@@ -167,26 +191,6 @@
    "kind": "New releases",
    "topic": [
     "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
-   "url": "https://arxiv.org/abs/2612.39682v1",
-   "source": "arXiv paper: RAG",
-   "kind": "Improvements",
-   "topic": [
-    "RAG"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
-   "url": "https://arxiv.org/abs/2612.39410v1",
-   "source": "arXiv paper: RAG",
-   "kind": "Improvements",
-   "topic": [
-    "RAG"
    ]
   },
   {
@@ -319,16 +323,6 @@
   },
   {
    "date": "2026-12-21",
-   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-   "source": "AWS Machine Learning blog",
-   "kind": "New releases",
-   "topic": [
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-21",
    "title": "MCP Python SDK v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging",
    "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
    "source": "MCP Python SDK",
@@ -442,16 +436,6 @@
    "title": "Cedar v4.16.0",
    "url": "https://github.com/cedar-policy/cedar/releases/tag/v4.16.0",
    "source": "Cedar",
-   "kind": "New releases",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/",
-   "source": "AWS What's New",
    "kind": "New releases",
    "topic": [
     "Agents"
