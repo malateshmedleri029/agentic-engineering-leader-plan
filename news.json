@@ -1,10 +1,10 @@
 {
- "checked": "December 30, 2026",
+ "checked": "December 31, 2026",
  "items": [
   {
-   "date": "2026-12-30",
-   "title": "FastAPI 0.170.8",
-   "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.8",
+   "date": "2026-12-31",
+   "title": "FastAPI 0.170.9",
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.9",
    "source": "FastAPI",
    "kind": "New releases",
    "topic": [
@@ -12,43 +12,85 @@
    ]
   },
   {
-   "date": "2026-12-29",
-   "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
-   "url": "https://arxiv.org/abs/2612.46553v1",
-   "source": "arXiv paper: agents",
+   "date": "2026-12-31",
+   "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning blog",
    "kind": "Improvements",
    "topic": [
-    "Memory",
-    "Agents",
-    "Gen AI"
+    "Agents"
    ]
   },
   {
-   "date": "2026-12-29",
-   "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
-   "url": "https://arxiv.org/abs/2612.46406v1",
-   "source": "arXiv paper: agents",
-   "kind": "Improvements",
+   "date": "2026-12-31",
+   "title": "Strands Agents v1.72.0",
+   "url": "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.72.0",
+   "source": "Strands Agents",
+   "kind": "New releases",
    "topic": [
-    "Agents",
-    "Gen AI"
+    "Agents"
    ]
   },
   {
-   "date": "2026-12-29",
-   "title": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
-   "url": "https://arxiv.org/abs/2612.46021v1",
-   "source": "arXiv paper: RAG",
+   "date": "2026-12-30",
+   "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+   "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+   "source": "Unit 42",
    "kind": "Security",
    "topic": [
+    "Guardrails"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.48915v1",
+   "source": "arXiv paper: agents",
+   "kind": "Improvements",
+   "topic": [
+    "Memory",
+    "Agents",
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations",
+   "url": "https://arxiv.org/abs/2612.48582v1",
+   "source": "arXiv paper: RAG",
+   "kind": "Improvements",
+   "topic": [
+    "RAG"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
+   "url": "https://arxiv.org/abs/2612.47513v1",
+   "source": "arXiv paper: RAG",
+   "kind": "Improvements",
+   "topic": [
     "RAG",
-    "Agents"
+    "Gen AI"
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "title": "SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory",
+   "url": "https://arxiv.org/abs/2612.47959v1",
+   "source": "arXiv paper: memory",
+   "kind": "Improvements",
+   "topic": [
+    "RAG",
+    "Memory",
+    "Agents",
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-30",
    "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
-   "url": "https://arxiv.org/abs/2612.47006v1",
+   "url": "https://arxiv.org/abs/2612.47006v2",
    "source": "arXiv paper: memory",
    "kind": "Improvements",
    "topic": [
@@ -58,12 +100,12 @@
   },
   {
    "date": "2026-12-29",
-   "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-   "url": "https://arxiv.org/abs/2612.46914v1",
-   "source": "arXiv paper: memory",
-   "kind": "Improvements",
+   "title": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
+   "url": "https://arxiv.org/abs/2612.47444v1",
+   "source": "arXiv paper: prompt injection",
+   "kind": "Attacks",
    "topic": [
-    "Memory",
+    "Guardrails",
     "Agents"
    ]
   },
@@ -77,16 +119,6 @@
     "Guardrails",
     "Agents",
     "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "title": "CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection",
-   "url": "https://arxiv.org/abs/2612.46006v1",
-   "source": "arXiv paper: prompt injection",
-   "kind": "Attacks",
-   "topic": [
-    "Guardrails"
    ]
   },
   {
@@ -108,16 +140,6 @@
    "kind": "New releases",
    "topic": [
     "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
-   "url": "https://arxiv.org/abs/2612.45556v1",
-   "source": "arXiv paper: RAG",
-   "kind": "New releases",
-   "topic": [
-    "RAG"
    ]
   },
   {
@@ -184,16 +206,6 @@
    ]
   },
   {
-   "date": "2026-12-23",
-   "title": "Strands Agents v1.71.0",
-   "url": "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.71.0",
-   "source": "Strands Agents",
-   "kind": "New releases",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
    "date": "2026-12-22",
    "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
@@ -209,16 +221,6 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
    "source": "AWS Machine Learning blog",
    "kind": "Security",
-   "topic": [
-    "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
-   "source": "AWS Machine Learning blog",
-   "kind": "New releases",
    "topic": [
     "Agents"
    ]
@@ -307,17 +309,6 @@
    "source": "AWS What's New",
    "kind": "New releases",
    "topic": [
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-   "source": "AWS Machine Learning blog",
-   "kind": "Improvements",
-   "topic": [
-    "Agents",
     "Gen AI"
    ]
   },
@@ -449,16 +440,6 @@
    "kind": "Attacks",
    "topic": [
     "MCP"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-   "source": "Microsoft Security blog",
-   "kind": "Attacks",
-   "topic": [
-    "Agents"
    ]
   },
   {
