@@ -1,22 +1,22 @@
 {
- "checked": "December 31, 2026",
+ "checked": "January 1, 2027",
  "items": [
   {
    "date": "2026-12-31",
-   "title": "FastAPI 0.170.9",
-   "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.9",
-   "source": "FastAPI",
-   "kind": "New releases",
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "source": "Microsoft Security blog",
+   "kind": "Security",
    "topic": [
     "Agents"
    ]
   },
   {
    "date": "2026-12-31",
-   "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
-   "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
-   "source": "AWS Machine Learning blog",
-   "kind": "Improvements",
+   "title": "FastAPI 0.170.9",
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.9",
+   "source": "FastAPI",
+   "kind": "New releases",
    "topic": [
     "Agents"
    ]
@@ -32,6 +32,83 @@
    ]
   },
   {
+   "date": "2026-12-31",
+   "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+   "url": "https://arxiv.org/abs/2612.51000v1",
+   "source": "arXiv paper: agents",
+   "kind": "Improvements",
+   "topic": [
+    "Memory",
+    "Agents",
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+   "url": "https://arxiv.org/abs/2612.49909v1",
+   "source": "arXiv paper: agents",
+   "kind": "Improvements",
+   "topic": [
+    "Agents",
+    "Gen AI"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization",
+   "url": "https://arxiv.org/abs/2612.49805v1",
+   "source": "arXiv paper: RAG",
+   "kind": "Improvements",
+   "topic": [
+    "RAG",
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+   "url": "https://arxiv.org/abs/2612.50504v1",
+   "source": "arXiv paper: memory",
+   "kind": "Improvements",
+   "topic": [
+    "Memory",
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+   "url": "https://arxiv.org/abs/2612.49782v1",
+   "source": "arXiv paper: memory",
+   "kind": "Improvements",
+   "topic": [
+    "RAG",
+    "Memory",
+    "Agents"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Private Vector Search for Cloud-Native Databases",
+   "url": "https://arxiv.org/abs/2612.50804v1",
+   "source": "arXiv paper: vector search",
+   "kind": "Improvements",
+   "topic": [
+    "Vector"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "ENDOR: The Battle of Declarative Recall in Vector Search",
+   "url": "https://arxiv.org/abs/2612.50371v1",
+   "source": "arXiv paper: vector search",
+   "kind": "Improvements",
+   "topic": [
+    "Vector"
+   ]
+  },
+  {
    "date": "2026-12-30",
    "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
    "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
@@ -43,14 +120,12 @@
   },
   {
    "date": "2026-12-30",
-   "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
-   "url": "https://arxiv.org/abs/2612.48915v1",
-   "source": "arXiv paper: agents",
-   "kind": "Improvements",
+   "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+   "source": "AWS What's New",
+   "kind": "New releases",
    "topic": [
-    "Memory",
-    "Agents",
-    "Gen AI"
+    "Agents"
    ]
   },
   {
@@ -61,41 +136,6 @@
    "kind": "Improvements",
    "topic": [
     "RAG"
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "title": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
-   "url": "https://arxiv.org/abs/2612.47513v1",
-   "source": "arXiv paper: RAG",
-   "kind": "Improvements",
-   "topic": [
-    "RAG",
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "title": "SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory",
-   "url": "https://arxiv.org/abs/2612.47959v1",
-   "source": "arXiv paper: memory",
-   "kind": "Improvements",
-   "topic": [
-    "RAG",
-    "Memory",
-    "Agents",
-    "Gen AI"
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
-   "url": "https://arxiv.org/abs/2612.47006v2",
-   "source": "arXiv paper: memory",
-   "kind": "Improvements",
-   "topic": [
-    "Memory",
-    "Agents"
    ]
   },
   {
@@ -140,27 +180,6 @@
    "kind": "New releases",
    "topic": [
     "Agents"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Venice: Universal Spectral Rate-Distortion Quantization Framework for Vector Search",
-   "url": "https://arxiv.org/abs/2612.43859v1",
-   "source": "arXiv paper: vector search",
-   "kind": "Improvements",
-   "topic": [
-    "Vector"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Kamome: Breaking the Memory Wall in Provably Exact Batched Vector Search",
-   "url": "https://arxiv.org/abs/2612.43440v1",
-   "source": "arXiv paper: vector search",
-   "kind": "Improvements",
-   "topic": [
-    "Vector",
-    "Memory"
    ]
   },
   {
